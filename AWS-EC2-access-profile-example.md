@@ -8,5 +8,6 @@ Let's suppose that:
   * Openflow protocol supported is openflow13, we select openflow13 ( instead of default openflow14 )
   * We need to use ubuntu username for ssh login to 18.197.164.250
   * Once logged on EC2, we need to use sudo to get root privilege
+  * we need to use no-stats python workaround because --no-stats options doesn't exist for ovs commands in this Open vSwitch release.
 
 Press the add profile button **a** and fill the communication profile popup as in ![communication profile popup](https://github.com/nbonnand/ovs-toolbox/blob/master/images/wiki/comm05.jpg)
