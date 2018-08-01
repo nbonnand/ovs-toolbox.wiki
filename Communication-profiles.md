@@ -47,8 +47,8 @@ Let's suppose that:
 ## 1.4 Example with a remote host reachable by paramiko with login/password
 
 Let's suppose that:
-* OvS bridge is br1
-* It is located on localhost.
-* We are using sudo to get root privileges
+* OvS bridge is br0
+* It is located on host 192.168.0.18.
+* We are using paramiko ssh implementation with login and password to reach 192.168.0.18.
 
 ![comm profile paramiko](https://github.com/nbonnand/ovs-toolbox/blob/master/images/wiki/comm04.jpg)
