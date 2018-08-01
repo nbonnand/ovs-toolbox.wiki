@@ -8,6 +8,21 @@ You need to tell where is the OvS bridge you want to manage. Is it on localhost 
 
 ![Communication profiles main tab](https://github.com/nbonnand/ovs-toolbox/blob/master/images/wiki/comm01.jpg)
 
+* a Add new profile
+* b Edit selected profile
+* c Delete selected profile
+* d Test selected profile by running a shell command on given host
+* e Load profiles from file
+* f Save all profiles to file
+* g Delete all profiles
+* h nickname of current profile 
+* i ip/hostname of current profile
+* j bridge of current profile
+* k Add new bridge ( using value in 'j' field )
+* l Display current bridge uid and status
+* m Search for bridges on current profile host
+* n Open output/error window
+* o Selected communication profile
 
 ## 1.2 Example with a remote host
 
