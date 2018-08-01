@@ -1,3 +1,7 @@
 ## 1.1 Creating a new bridge
 
+* **a** Select a profile
+* **b** Edit switch field and enter new switch name
+* **c** push button to apply
 
+![new bridge](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/comm07.jpg)
