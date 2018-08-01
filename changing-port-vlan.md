@@ -1,6 +1,6 @@
 ## 2.3 Changing port vlan
 
-In this example, we want to change vlan tag of port P17 into 205
+In this example, we want to change vlan tag of port P17 from br1 switch into 205
 * **a** Select port P17
 * **b** Select VLAN section
 * **c** Enter new tag: 205
