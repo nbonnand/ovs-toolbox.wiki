@@ -7,4 +7,4 @@ Let's suppose that:
 * We are using ssh key /home/bonnand/.ssh/id_rsa
 * Once logged on EC2, we are using sudo to get root privilege
 
-Press the add profile button **a** and fill the communication profile popup as in ![communication profile popup](https://github.com/nbonnand/ovs-toolbox/blob/master/images/wiki/comm02.jpg)
+Press the add profile button **a** and fill the communication profile popup as in ![communication profile popup](https://github.com/nbonnand/ovs-toolbox/blob/master/images/wiki/comm05.jpg)
