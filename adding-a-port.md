@@ -7,6 +7,7 @@ In this example, we can see that br1 switch already has got 2 ports ( P1 and P2 
 * **c** (Optional) Enter requested openflow port number: 517
 * **d** Press button
 * **e** New port will be added to switch shown in current profile
+
 P17 port will automatically appear in the list after P1 and P2.
 
 ![new port](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/port01.jpg)
