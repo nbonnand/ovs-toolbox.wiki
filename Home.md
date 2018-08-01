@@ -11,4 +11,5 @@
 ### [2.1) Creating a new bridge](https://github.com/nbonnand/ovs-toolbox/wiki/creating-a-new-bridge)
 ### [2.2) Adding a port](https://github.com/nbonnand/ovs-toolbox/wiki/adding-a-port)
 ### [2.3) Changing port vlan](https://github.com/nbonnand/ovs-toolbox/wiki/changing-port-vlan)
+### [2.4) Changing port trunk settings](https://github.com/nbonnand/ovs-toolbox/wiki/changing-port-trunk-settings)
 
