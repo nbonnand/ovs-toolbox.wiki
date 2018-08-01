@@ -24,7 +24,7 @@ You need to tell where is the OvS bridge you want to manage. Is it on localhost 
 * **n** Open output/error window
 * **o** Selected communication profile
 
-## 1.2 Example with a remote host
+## 1.2 Example with a remote host reachable by ssh
 
 Let's suppose that:
 * OvS bridge is br0
