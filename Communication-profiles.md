@@ -33,3 +33,13 @@ Let's suppose that:
 * We are using ssh key /home/bonnand/.ssh/id_rsa
 
 Press the add profile button **a** and fill the communication profile popup as in ![communication profile popup](https://github.com/nbonnand/ovs-toolbox/blob/master/images/wiki/comm02.jpg)
+
+
+## 1.3 Example with a local host and sudo
+
+Let's suppose that:
+* OvS bridge is br1
+* It is located on localhost.
+* We are using sudo to get root privileges
+
+
