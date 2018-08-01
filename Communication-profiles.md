@@ -43,3 +43,12 @@ Let's suppose that:
 * We are using sudo to get root privileges
 
 ![comm profile for localhost with sudo](https://github.com/nbonnand/ovs-toolbox/blob/master/images/wiki/comm03.jpg)
+
+## 1.4 Example with a remote host reachable by paramiko with login/password
+
+Let's suppose that:
+* OvS bridge is br1
+* It is located on localhost.
+* We are using sudo to get root privileges
+
+![comm profile paramiko](https://github.com/nbonnand/ovs-toolbox/blob/master/images/wiki/comm04.jpg)
