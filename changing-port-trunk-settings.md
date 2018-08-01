@@ -1,6 +1,6 @@
 ### 2.4) Changing port trunk settings
 
-In this example, we want port P2 to be a trunk port and to allow only packets tagged with 102,103 or 202.
+In this example, we want port P2 from br1 switch to be a trunk port and to allow only packets tagged with 102,103 or 202.
 * **a** Select port P2
 * **b** Select VLAN section
 * **c** Select TRUNK in listbox
