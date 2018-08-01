@@ -1,6 +1,6 @@
 # 1 Communication profiles
 
-## 1.1 Purpose of a communication profile
+## 1.1 Purpose of communication profiles
 
 You need to tell where is the OvS bridge you want to manage. Is it on localhost ? Is it on a remote host ? What is the host ip address ? How to to access it ? With ssh ? With paramiko ? With which ssh key ? With which username ? Is sudo needed ?
 
