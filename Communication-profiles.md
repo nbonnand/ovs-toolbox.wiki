@@ -22,10 +22,10 @@ You need to tell where is the OvS bridge you want to manage. Is it on localhost 
 * **n** Open output/error window
 * **o** Selected communication profile
 
-## 1.2 [ssh host access profile](https://github.com/nbonnand/ovs-toolbox/wiki/comm_profile_ssh)
+## 1.2 [ssh host access profile example](https://github.com/nbonnand/ovs-toolbox/wiki/comm_profile_ssh)
 
 
-## 1.3 Example with a local host and sudo
+## 1.3 [sudo access profile example](https://github.com/nbonnand/ovs-toolbox/wiki/sudo-access-profile-example)
 
 
 ## 1.4 Example with a remote host reachable by paramiko with login/password
