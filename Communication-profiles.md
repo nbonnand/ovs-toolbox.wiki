@@ -2,7 +2,7 @@
 
 You need to tell where is the OvS bridge you want to manage. Is it on localhost ? Is it on a remote host ? What is the host ip address ? How to to access it ? With ssh ? With paramiko ? With which ssh key ? With which username ? Is sudo needed ?
 
-![Communication profiles main tab](https://github.com/nbonnand/ovs-toolbox/blob/master/images/wiki/comm01.jpg)
+![Communication profiles main tab](https://github.com/nbonnand/ovs-toolbox/blob/master/wiki/comm01.jpg)
 
 * **a** Add new profile
 * **b** Edit selected profile
