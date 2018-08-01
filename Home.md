@@ -10,6 +10,7 @@ You need to tell where is the OvS bridge you want to manage. Is it on localhost 
 
 Let's suppose that:
 * OvS bridge is br0
-* It is located on host 192.168.0.17.
-* We use root username to access 192.168.0.17
-* We use /home/bonnand/.ssh/id_rsa ssh key
+* It is located on host 192.168.0.18.
+* We are using root username to access 192.168.0.17
+* We are using ssh key /home/bonnand/.ssh/id_rsa
+
