@@ -1,4 +1,4 @@
-## 1.1 Creating a new bridge
+## 2.1 Creating a new bridge
 
 * **a** Select a profile
 * **b** Edit switch field and enter new switch name
