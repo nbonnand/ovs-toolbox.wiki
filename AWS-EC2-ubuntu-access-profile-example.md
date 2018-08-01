@@ -2,7 +2,7 @@
 
 Let's suppose that:
 * OvS bridge is br0
-* It is located on AWS EC2 18.185.49.221
+* It is located on AWS EC2 18.197.164.250
 * We are using ssh key /home/bonnand/.ssh/nicolas_AWS.pem
 * As we are using EC2 ubuntu/images/hvm-ssd/ubuntu-xenial-16.04-amd64-server-20180627 (ami-de8fb135):
   * As Openflow max protocol version supported is openflow13, we select openflow13 ( instead of default openflow14 )
