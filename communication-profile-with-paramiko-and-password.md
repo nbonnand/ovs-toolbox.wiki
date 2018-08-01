@@ -5,4 +5,4 @@ Let's suppose that:
 * It is located on host 192.168.0.18.
 * We are using paramiko ssh implementation with login and password to reach 192.168.0.18.
 
-![comm profile paramiko](https://github.com/nbonnand/ovs-toolbox/blob/master/images/wiki/comm04.jpg)
+![comm profile paramiko](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/comm04.jpg)
