@@ -8,9 +8,9 @@ You need to tell where is the OvS bridge you want to manage. Is it on localhost 
 
 ![Communication profiles main tab](https://github.com/nbonnand/ovs-toolbox/blob/master/images/wiki/comm01.jpg)
 
-* a Add new profile
-* b Edit selected profile
-* c Delete selected profile
+* **a** Add new profile
+* **b** Edit selected profile
+* **c** Delete selected profile
 * d Test selected profile by running a shell command on given host
 * e Load profiles from file
 * f Save all profiles to file
