@@ -22,13 +22,8 @@ You need to tell where is the OvS bridge you want to manage. Is it on localhost 
 * **n** Open output/error window
 * **o** Selected communication profile
 
-## 1.2 Example with a remote host reachable by ssh
+## 1.2 [ssh host access profile](https://github.com/nbonnand/ovs-toolbox/wiki/comm_profile_ssh)
 
-Let's suppose that:
-* OvS bridge is br0
-* It is located on host 192.168.0.18.
-* We are using root username to access 192.168.0.17
-* We are using ssh key /home/bonnand/.ssh/id_rsa
 
 Press the add profile button **a** and fill the communication profile popup as in ![communication profile popup](https://github.com/nbonnand/ovs-toolbox/blob/master/images/wiki/comm02.jpg)
 
