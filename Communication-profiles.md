@@ -42,4 +42,4 @@ Let's suppose that:
 * It is located on localhost.
 * We are using sudo to get root privileges
 
-
+![comm profile for localhost with sudo](https://github.com/nbonnand/ovs-toolbox/blob/master/images/wiki/comm03.jpg)
