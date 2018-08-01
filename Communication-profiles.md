@@ -25,17 +25,8 @@ You need to tell where is the OvS bridge you want to manage. Is it on localhost 
 ## 1.2 [ssh host access profile](https://github.com/nbonnand/ovs-toolbox/wiki/comm_profile_ssh)
 
 
-Press the add profile button **a** and fill the communication profile popup as in ![communication profile popup](https://github.com/nbonnand/ovs-toolbox/blob/master/images/wiki/comm02.jpg)
-
-
 ## 1.3 Example with a local host and sudo
 
-Let's suppose that:
-* OvS bridge is br1
-* It is located on localhost.
-* We are using sudo to get root privileges
-
-![comm profile for localhost with sudo](https://github.com/nbonnand/ovs-toolbox/blob/master/images/wiki/comm03.jpg)
 
 ## 1.4 Example with a remote host reachable by paramiko with login/password
 
