@@ -10,4 +10,4 @@ Let's suppose that:
   * Once logged on EC2, we need to use sudo to get root privilege
   * We need to use no-stats python workaround because --no-stats options doesn't exist for ovs commands in this Open vSwitch release.
 
-Press the add profile button **a** and fill the communication profile popup as in ![communication profile popup](https://github.com/nbonnand/ovs-toolbox/blob/master/images/wiki/comm05.jpg)
+Fill the communication profile popup as in ![communication profile popup](https://github.com/nbonnand/ovs-toolbox/blob/master/images/wiki/comm05.jpg)
