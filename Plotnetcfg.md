@@ -6,7 +6,9 @@ In this example, we have 4 docker containers ( from 10.0.0.2 to 10.0.0.5 ) conne
 * 10.0.0.4 is connected via P04 port (vlan tag 300)
 * 10.0.0.5 is connected via P05 (trunk with allowed tags 100 and 200)
 
-In order to automatically generate a nice network graph, we are going to use a third party tool called [Plotnetcfg](https://github.com/jbenc/plotnetcfg). Please note that Plotnetcfg is not provided with ovs-toolbox. You need to [download](https://github.com/jbenc/plotnetcfg) and install it ! You will also need [Graphviz](https://www.graphviz.org/) library . Once this preliminary installation is done, you can use it through ovs-toolbox like this:
+In order to automatically generate a nice network graph, we are going to use a third party tool called [Plotnetcfg](https://github.com/jbenc/plotnetcfg). Please note that Plotnetcfg is not provided with ovs-toolbox. You need to [download](https://github.com/jbenc/plotnetcfg) and install it ! You will also need [Graphviz](https://www.graphviz.org/) library . See installation [notes](https://github.com/nbonnand/ovs-toolbox/blob/master/INSTALL).
+
+ Once this preliminary installation is done, you can use it through ovs-toolbox like this:
 
 
 ![new bridge](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/plotnetcfg.jpg)
