@@ -1,4 +1,4 @@
-## 3.2 Graphing with IPFIX
+## 3.3 Graphing with IPFIX
 
 I have a running IPFIX collector listening on 192.168.0.18 port 59000 and want to graph network traffic of br0 bridge.
 
