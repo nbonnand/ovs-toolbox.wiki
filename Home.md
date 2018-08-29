@@ -15,3 +15,4 @@
 ### [2.5) Changing interface type](https://github.com/nbonnand/ovs-toolbox/wiki/Changing-interface-type)
 ### [2.6) Deleting a port](https://github.com/nbonnand/ovs-toolbox/wiki/Deleting-a-port)
 ### [2.7) Displaying interface status](https://github.com/nbonnand/ovs-toolbox/wiki/Displaying-interface-status)
+### [2.7) Displaying interface status](https://github.com/nbonnand/ovs-toolbox/wiki/Disabling-port
