@@ -1,4 +1,4 @@
-## Welcome to the ovs-toolbox wiki!
+## Welcome to ovs-toolbox wiki!
 ### ovs-toolbox.py is a graphical user interface for local or remote Open vSwitch (OvS).
 
 ## 1) Communication profiles
