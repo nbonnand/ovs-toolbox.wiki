@@ -18,5 +18,7 @@ The result can be seen on NTOP interface:
 
 Here are some details on how to basically configure NTOP NetFLOW collector:
 ![sflow](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/ntop04.jpg)
-* **f** Select Configure
-* **g** Enter listening port for collector
+* **h** Select Configure
+* **i** Enter listening port for collector
+
+* If you want to delete, NetFlow configuration from your current OvS bridge, press **g**
