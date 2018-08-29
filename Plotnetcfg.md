@@ -12,7 +12,7 @@ In order to automatically generate a nice network graph, we are going to use a t
 ![new bridge](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/plotnetcfg.jpg)
 * **a** Select Plotnetcfg tab.
 * **b** Select refresh button to generate and display the graph.
-* You can tweak font size, rank separation size, node separation siez if you want.
+* You can tweak font size, rank separation size, node separation size if you want.
 * You can filter out some annoying information that you don't want to display by adding keywords in the filter out field **c**. After that you need to refresh again by pressing **b** to recalculate new image.
 * If you need this image for your documentation, you can directly copy it from path **d**
  
