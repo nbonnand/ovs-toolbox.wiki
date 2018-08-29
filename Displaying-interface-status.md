@@ -17,7 +17,7 @@ In some case, you will get some external information in **d** ( Here you can see
 ![if stats01](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/ifstats01.jpg)
 * **e1** shows the stats
 * **e2** Use these buttons to chose between absolute and relative counters.
-* **e3** Use these button to select what unit you want counters to be displayed with.
+* **e3** Use these buttons to select what unit you want counters to be displayed with.
 * **e4** Use these buttons to show or hide counter columns
 
 ![if stats02](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/ifstats02.jpg)
