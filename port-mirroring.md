@@ -7,4 +7,5 @@ Let's say we want to mirror to dum01 port
 ![new bridge](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/portmirroring.jpg)
 * **a** Select Mirror section
 * **b** Enter a name for this new mirror, for example "mymirror"
-* **c** Select P02 port and click button **d** to add it to src port
+* **c** Select P02 port and click button **d** to add it to src port list  
+* Select P02 port **c** and SHIFT select P03 port **e**, then click button **f** to add them to dst port list
