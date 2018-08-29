@@ -14,5 +14,5 @@ In order to automatically generate a nice network graph, we are going to use a t
 * **b** Select refresh button to generate and display the graph.
 * You can tweak font size, rank separation size, node separation size if you want.
 * You can filter out some annoying information that you don't want to display by adding keywords in the filter out field **c**. After that you need to refresh again by pressing **b** to recalculate new image.
-* If you need this image for your documentation, you can directly copy it from path **d**
+* If you need generated image for your documentation, you can directly copy it from path **d**
  
