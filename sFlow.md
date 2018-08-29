@@ -15,4 +15,5 @@ With 2 docker containers (10.0.0.2 and 10.0.03) attached to br0, let's generate 
 The result can be seen on NTOP interface:
 ![sflow](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/ntop.jpg)
 
-After a while, P05 port will automatically disappear from the list.
+Here are some details on the sFlow collector configuration of NTOP:
+![sflow](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/ntop02.jpg)
