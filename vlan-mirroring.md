@@ -11,7 +11,7 @@ Let's say we want to mirror to dum001 port
 * **c** Enter a name for this new mirror, for example "vlanmirror"
 * **d** Select 'all ports' checkbox
 * **e** Enter vlan number: 400
-* **f** Enter "dumm001" in output port and click button 
+* **f** Enter "dumm001" in output port
 * Push **g** to create "vlanmirror". You should see it appear in mirror list **h** 
 
 ### 5.3.2 Wireshark capture
