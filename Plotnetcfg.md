@@ -5,6 +5,7 @@ In this example, we have 4 docker containers ( from 10.0.0.2 to 10.0.0.5 ) conne
 * 10.0.0.3 is connected via P03 port (vlan tag 200)
 * 10.0.0.4 is connected via P04 port (vlan tag 300)
 * 10.0.0.5 is connected via P05 (trunk with allowed tags 100 and 200)
+
 In order to automatically generate a nice network graph, we are going to use a third party tool called Plotnetcfg.
 
 
