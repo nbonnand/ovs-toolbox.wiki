@@ -1,6 +1,6 @@
 ## 5.2 Port mirroring
 
-Let's say we want to mirror to dum01 port
+Let's say we want to mirror to dum001 port
 * all traffic that comes from P02
 * all traffic that goes to P02 or P03
 
@@ -8,4 +8,4 @@ Let's say we want to mirror to dum01 port
 * **a** Select Mirror section
 * **b** Enter a name for this new mirror, for example "mymirror"
 * **c** Select P02 port and click button **d** to add it to src port list  
-* Select P02 port **c** and SHIFT select P03 port **e**, then click button **f** to add them to dst port list
+* Select P02 port (**c**) and SHIFT-select P03 port (**e**), then click button **f** to add them to dst port list.
