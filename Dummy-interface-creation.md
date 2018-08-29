@@ -1,13 +1,13 @@
 ## 5.1 Creating a dummy interface dumm01
 
-### 5.1.1 We are going to create a dummy port on linux host
+### 5.1.1 Creation of port dum001 on linux
 ![dumm01](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dummyport.jpg)
-* **a** Select IP tab
+* **a** Select IP tab ( tab dedicated to iproute2 )
 * **b** Enter a name for this dummy port
 * **c** push button to apply
 
 
-### 
+### 5.2.1 Creation of associated OvS port 
 ![dumm02](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dummyport02.jpg)
 
 ![dumm03](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dummyport03.jpg)
