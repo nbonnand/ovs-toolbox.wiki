@@ -15,10 +15,14 @@ In some case, you will get some external information in **d** ( Here you can see
 
 * **e** By pressing e, you will get a pop with traffic statistics of all currently selected ports. 
 ![if stats01](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/ifstats01.jpg)
+**e1** shows the stats
+**e2** Use these buttons to chose between absolute and relative counters.
+**e3** Use these button to select what unit you want counters to be displayed with.
+**e4** Use these buttons to show or hide counter columns
 
+![if stats02](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/ifstats02.jpg)
 * **b1** Select b1 to display absolute counters
 * **b2** Select b2 to display relative counters since last reset
 * **b3** Select b3 to display relative counters per second since last reset
 * **b4** Push b4 to reset counters
 * **b5** Push b5 to refresh
-![if stats02](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/ifstats02.jpg)
