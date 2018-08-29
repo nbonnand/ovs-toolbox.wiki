@@ -29,6 +29,8 @@
 
 ## 5) Mirroring
 ### [5.1) Creation of a dummy interface](https://github.com/nbonnand/ovs-toolbox/wiki/Dummy-interface-creation)
+### [5.2) Port mirroring](https://github.com/nbonnand/ovs-toolbox/wiki/port-mirroring)
+### [5.3) Vlan mirroring](https://github.com/nbonnand/ovs-toolbox/wiki/vlan-mirroring)
 
 
 ( work in progress !)
