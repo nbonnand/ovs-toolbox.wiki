@@ -1,5 +1,5 @@
 ## Welcome to the ovs-toolbox wiki!
-### ovs-toolbox.py is a graphical user interface for Open vSwitch (OvS).
+### ovs-toolbox.py is a graphical user interface for local or remote Open vSwitch (OvS).
 
 ## 1) Communication profiles
 ### [1.1) Purpose of communication profiles](https://github.com/nbonnand/ovs-toolbox/wiki/Communication-profiles)
