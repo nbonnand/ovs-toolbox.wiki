@@ -16,4 +16,4 @@ Let's say we want to mirror to dum001 port
 
 ### 5.3.2 Wireshark capture
 You can now launch wireshark and have it capture interface dumm01
-![wireshark](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/wireshark01.jpg)
+![wireshark](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/wireshark02.jpg)
