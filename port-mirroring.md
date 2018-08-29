@@ -1,0 +1,10 @@
+## 5.2 Port mirroring
+
+Let's say we want to mirror to dum01 port
+* all traffic that comes from P02
+* all traffic that goes to P02 or P03
+
+![new bridge](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/portmirroring.jpg)
+* **a** Select Mirror section
+* **b** Enter a name for this new mirror, for example "mymirror"
+* **c** Select P02 port and click button **d** to add it to src port
