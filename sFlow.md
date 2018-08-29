@@ -1,4 +1,4 @@
-## 3.1 sFLow
+## 3.2 Graphing with sFLow and NTOP
 
 I have a running NTOP server listening to sFlow on 192.168.0.18 port 61000 and want to graph network traffic of br0 bridge.
 
