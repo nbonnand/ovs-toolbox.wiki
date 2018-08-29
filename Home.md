@@ -32,5 +32,10 @@
 ### [5.2) Port mirroring](https://github.com/nbonnand/ovs-toolbox/wiki/port-mirroring)
 ### [5.3) Vlan mirroring](https://github.com/nbonnand/ovs-toolbox/wiki/vlan-mirroring)
 
+## 6) Ingress policing
+### [6.1) Ingress policing configuration](https://github.com/nbonnand/ovs-toolbox/wiki/ingress-policing)
 
+## 7) QOS
+### [7.1) Queue configuration](https://github.com/nbonnand/ovs-toolbox/wiki/queue)
+### [7.2) QOS configuration](https://github.com/nbonnand/ovs-toolbox/wiki/qos)
 ( work in progress !)
