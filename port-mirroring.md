@@ -9,3 +9,5 @@ Let's say we want to mirror to dum001 port
 * **b** Enter a name for this new mirror, for example "mymirror"
 * **c** Select P02 port and click button **d** to add it to src port list  
 * Select P02 port (**c**) and SHIFT-select P03 port (**e**), then click button **f** to add them to dst port list.
+* **g** Select dumm001 port and click button **h** to add it to output port (i)
+* Push **j** to create "mymirror". You should see it appear in mirror list **k** 
