@@ -1,12 +1,12 @@
-## 3.1 Graphing with NetFLow and NTOP
+## 3.1 Graphing with NetFLOW and NTOP
 
-I have a running NTOP server with a NetFlow collector listening on 192.168.0.18 port 62000 and want to graph network traffic of br0 bridge.
+I have a running NTOP server with a NetFLOW collector listening on 192.168.0.18 port 62000 and want to graph network traffic of br0 bridge.
 
  
 
 ![sflow](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/netflow.jpg)
 * **a** Select Flows tab
-* **b** Select NetFlow tab
+* **b** Select NetFLOW tab
 * **c** Enter ip and port of distant NTOP server
 * **d** Validate. A UUID should appear in **e** !
 
@@ -16,7 +16,7 @@ The result can be seen on NTOP interface:
 ![sflow](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/ntop03.jpg)
 
 
-Here are some details on how to basically configure NTOP NetFlow collector:
+Here are some details on how to basically configure NTOP NetFLOW collector:
 ![sflow](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/ntop04.jpg)
 * **f** Select Configure
 * **g** Enter listening port for collector
