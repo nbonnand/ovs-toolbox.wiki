@@ -1,4 +1,4 @@
-## 2.4 Changing interface type
+## 2.4 Displaying interface status
 In this example, we have a Cisco virtual ASA firewall connected to br0.
 
 This ASAv has 3 ports asav01-0, asav01-1 and asav-cons
@@ -21,4 +21,4 @@ In some case, you will also be able to get some external information in **d** ( 
 * **b3** Push b3
 * **b4** Push b4
 * **b5** Push b5
-![if stats02](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/ifstats01.jpg)
+![if stats02](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/ifstats02.jpg)
