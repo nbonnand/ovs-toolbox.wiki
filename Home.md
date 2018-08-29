@@ -27,4 +27,6 @@
 ## 4) Plotnetcfg
 ### [4.1) Using Plotnetcfg to display network graph](https://github.com/nbonnand/ovs-toolbox/wiki/Plotnetcfg)
 
+## 5) Mirroring
+### [4.1) Using Plotnetcfg to display network graph](https://github.com/nbonnand/ovs-toolbox/wiki/Plotnetcfg)
 ( work in progress !)
