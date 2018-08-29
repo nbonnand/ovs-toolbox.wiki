@@ -15,5 +15,8 @@ With 2 docker containers (10.0.0.2 and 10.0.03) attached to br0, let's generate 
 The result can be seen on NTOP interface:
 ![sflow](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/ntop.jpg)
 
-Here are some details on the sFlow collector configuration of NTOP:
+
+Here are some details on how to basically configure NTOP sFlow collector:
 ![sflow](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/ntop02.jpg)
+* **f** Select Configure
+* **g** Enter listening port for collector
