@@ -17,3 +17,4 @@
 
 ### 5.2.2 Selection of OvS dum001 port 
 ![dumm03](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dummyport03.jpg)
+If everything worked, you should now see in **e** an OvS port dum01 associated with an interface dum01 ( in **f**)
