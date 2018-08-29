@@ -11,8 +11,9 @@
 ![dumm02](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dummyport02.jpg)
 * **a** Check box to display linux host interfaces
 * **b** Press to refresh list
-* **c** Select linux dum001 interface
-* **d** Push button to create OvS port associated with this interface
+* **c** Open _HOST port to display all linux interfaces (shown by "ip link" command )
+* **d** Select linux dum001 linux interface
+* **e** Push button to create OvS port associated with this interface
 
-
+### 5.2.2 Selection of OvS dum001 port 
 ![dumm03](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dummyport03.jpg)
