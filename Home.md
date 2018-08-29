@@ -24,6 +24,6 @@
 ### [3.2) with sFlow and NTOP](https://github.com/nbonnand/ovs-toolbox/wiki/sFlow)
 ### [3.3) with IPFIX](https://github.com/nbonnand/ovs-toolbox/wiki/IPFIX)
 
-## 4) Using Plotnetcfg to display network graph](https://github.com/nbonnand/ovs-toolbox/wiki/Plotnetcfg)
+## [4) Using Plotnetcfg to display network graph](https://github.com/nbonnand/ovs-toolbox/wiki/Plotnetcfg)
 
 ( work in progress !)
