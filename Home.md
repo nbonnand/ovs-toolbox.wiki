@@ -39,7 +39,7 @@
 ### [7.0) Reference example](https://github.com/nbonnand/ovs-toolbox/wiki/qos-reference-example)
 ### [7.1) Queues configuration](https://github.com/nbonnand/ovs-toolbox/wiki/queue)
 ### [7.2) QOS configuration](https://github.com/nbonnand/ovs-toolbox/wiki/qos)
-### [7.3) Mapping QOS with Queues](https://github.com/nbonnand/ovs-toolbox/wiki/Mapping-QOS-with-queues
+### [7.3) Mapping QOS with Queues](https://github.com/nbonnand/ovs-toolbox/wiki/Mapping-QOS-with-queues)
 
 
 ( work in progress !)
