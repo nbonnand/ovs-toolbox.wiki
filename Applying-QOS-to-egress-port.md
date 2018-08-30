@@ -14,7 +14,7 @@ We are not done ! There is a last thing we need to do!! We need to apply QOS 50c
 
 In order to check, to which egress port a QOS is applied do the following:
 
-(https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/qosout01.jpg
+![qosout](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/qosout01.jpg)
 * **f** Select QOS 50c7a9a6-9a7b-4c0a-8711-832ee3d26782
 * **g** Push button
 * A popup **Output** (see **h**) appears and list of every ports where QOS 50c7a9a6-9a7b-4c0a-8711-832ee3d26782 is applied are listed.
