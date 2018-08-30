@@ -1,6 +1,6 @@
 ## 7.4 Associating network traffic and QOS mapid
 
-This operation is usually done manually by setting OpenFlow rules. Here the flow button will geerate a simple openFlow rule for you. If you want something more complex, edit this rule in OpenFlow Editor.
+This operation is usually done manually by setting OpenFlow rules. Here the flow button will generate a simple openFlow rule for you. If you want something more complex, edit this rule in OpenFlow Editor.
 
 
 ### 7.4.1 Mapping traffic ingressing port PA with first queue
