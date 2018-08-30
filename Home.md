@@ -52,5 +52,6 @@
 
 ## 8) Bond
 ### [8.0) Example](https://github.com/nbonnand/ovs-toolbox/wiki/bond-example)
+### [8.1) veth pairs creation](https://github.com/nbonnand/ovs-toolbox/wiki/veth-pairs-creation)
 
 ### ( Work in progress !!!!!!)
