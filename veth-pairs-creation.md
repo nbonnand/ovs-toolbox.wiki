@@ -27,3 +27,6 @@ Let's create our first veth pair.
 * **n** Same with a docker container 10.0.0.2 connected to b2 through P2. 
 * **o** First veth pair (p12a-p21a)
 * **p** Second veth pair (p12b-21b)
+
+Currently there is no connection between br1 and br2. If we try to ping W2 from W1, it will of course not work.
+![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/vethping.jpg)
