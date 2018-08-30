@@ -36,6 +36,7 @@
 ### [6.1) Ingress policing configuration](https://github.com/nbonnand/ovs-toolbox/wiki/ingress-policing)
 
 ## 7) QOS
+### [7.0) Reference example](https://github.com/nbonnand/ovs-toolbox/wiki/qos-reference-example)
 ### [7.1) Queue configuration](https://github.com/nbonnand/ovs-toolbox/wiki/queue)
 ### [7.2) QOS configuration](https://github.com/nbonnand/ovs-toolbox/wiki/qos)
 ( work in progress !)
