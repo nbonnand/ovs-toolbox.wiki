@@ -23,7 +23,7 @@ Let's create our first veth pair.
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/vethplotnetcfg.jpg)
 * **g** Select plotnetcfg tab
 * **h** validate to refresh diagram
-* **m**
-* **n**
-* **o**
-* **p**
+* **m** Here you see a docker container that I have already created to prepare this demo. It is connected to br1 through port P1.
+* **n** Same with a docker container connected to b2 through P2. 
+* **o** First veth pair
+* **p** Second veth pair
