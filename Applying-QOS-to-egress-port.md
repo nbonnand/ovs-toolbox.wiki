@@ -19,4 +19,5 @@ In order to check, to which egress port a QOS is applied, do the following:
 * **g** Push button
 * A popup **Output** (see **h**) appears and ports where QOS 50c7a9a6-9a7b-4c0a-8711-832ee3d26782 is applied are listed.
 * **i** Here, whe can see it is applied only on port PW. This is what we want, we can close Output popup.
- 
+
+In next chapter, we are going to test this QOS with iperf: [Testing-QOS-iperf](https://github.com/nbonnand/ovs-toolbox/wiki/Testing-QOS---iperf)
