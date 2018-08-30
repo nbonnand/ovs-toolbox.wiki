@@ -1,6 +1,6 @@
 ## 7.6 Testing QOS - iperf 
 
-We are not done ! There is a last thing we need to do!! We need to apply QOS 50c7a9a6-9a7b-4c0a-8711-832ee3d26782 to egress port PW.
+Let's test !
 
 ### 7.6.1 iperf test from WorkstationA to WebServer
 
