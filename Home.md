@@ -34,6 +34,7 @@
 
 ## 6) Ingress policing
 ### [6.1) Ingress policing configuration](https://github.com/nbonnand/ovs-toolbox/wiki/ingress-policing)
+### [6.2) Removing Ingress policing configuration](https://github.com/nbonnand/ovs-toolbox/wiki/removing-ingress-policing)
 
 ## 7) QOS
 ### [7.0) Reference example](https://github.com/nbonnand/ovs-toolbox/wiki/qos-reference-example)
