@@ -14,12 +14,16 @@ Let's create our first veth pair.
 * **c** Replace p21a by p21b
 * **d** Push button to validate
 
-### 8.1.3 verification with ip link
+### 8.1.3 Verification with ip link
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/bondveth2.jpg)
 * **e** Press button
 * **f** You should see all host interface in Output popup ( including your veth pairs )
 
-### 8.1.3 verification with plotnetcfg
+### 8.1.4 Verification with plotnetcfg
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/vethplotnetcfg.jpg)
 * **g** Select plotnetcfg tab
 * **h** validate to refresh diagram
+* **m**
+* **n**
+* **o**
+* **p**
