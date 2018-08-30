@@ -15,7 +15,7 @@
 Let's run iperf between WorkstationA and WebServer.
 
 ![new port](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/iperf01.jpg)
-We can see that without limitation , we can reach 31.9Gbit/s 
+Without QOS limitation, we can reach 31.9Gbit/s 
 
 Now, we want to limit traffic:
 * 10 Mb/s from WorkstationA to WebServer.
