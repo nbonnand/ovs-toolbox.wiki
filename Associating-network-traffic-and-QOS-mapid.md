@@ -30,3 +30,5 @@ Let's have a look at OpenFlow rules that were just created.
 * **n** Hit refresh
 * **o** This rule tells that traffic that enters OpenFlow port 5 ( aka PA port ) will be sent to queue mapid 123
 * **p** This rule tells that traffic that enters OpenFlow port 6 ( aka PB port) will be sent to queue mapid 234
+
+If you want to do something more complex, feel free to edit these rules via this OpenFlow editor !
