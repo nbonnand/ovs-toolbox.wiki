@@ -1,4 +1,4 @@
-## 7.3 Queue configuration
+## 7.3 QOS configuration
 
 ![new port](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/queue01.jpg)
 
