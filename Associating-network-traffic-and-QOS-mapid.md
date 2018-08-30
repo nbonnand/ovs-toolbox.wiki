@@ -22,11 +22,11 @@ This operation is usually done manually by setting OpenFlow rules. Here the flow
 
 ### 7.4.3 Display Openflow newly created rules
 
+Let's have a look to OpenFlow rules that were just created.
+ 
 ![qos](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/qosofedit01.jpg)
 
 * **m** Select Openflow tab
 * **n** Hit refresh
-* **o** This rule tells that traffic that enters Openflow port 5 ( aka PA port ) will be sent to queue mapid 123
- **p** This rule tells that traffic that enters Openflow port 6 ( aka PB port) will be sent to queue mapid 123
-
-qosofedit01.jpg
+* **o** This rule tells that traffic that enters OpenFlow port 5 ( aka PA port ) will be sent to queue mapid 123
+* **p** This rule tells that traffic that enters OpenFlow port 6 ( aka PB port) will be sent to queue mapid 234
