@@ -4,8 +4,15 @@
 
 3 hosts: WorkstationA, WorkstationB, WebServer connected to br0 bridge.
 
+![new port](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/qos01.jpg)
+
 * WorkstationA (10.0.0.5) is connected to br0 with port PA (of port number 5).
 * WorkstationB (10.0.0.6) is connected to br0 with port PB (of port number 6).
 * WebServer (10.0.0.10) is connected to br0 with port PW.
 
-We want to limit traffic from WorkstationA to WebServer to 10 Mbps and from WorkstationB to WebServer to 20 Mbps.
+Let's run iperf between WorkstationA and WebServer.
+
+![new port](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/qos01.jpg)
+We can see that without limitation , we can reach 31.9Gbit/s 
+
+Now we want to limit traffic from WorkstationA to WebServer to 10 Mbps and from WorkstationB to WebServer to 20 Mbps. We first need to define queues.
