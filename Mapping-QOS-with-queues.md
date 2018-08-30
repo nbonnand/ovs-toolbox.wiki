@@ -2,7 +2,7 @@
 
 ![qos](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/qosmap01.jpg)
 * **a** We are still in QOS tab
-* **b** Select first queue in queue table
-* **c** Select QOS in QOS table
+* **b** Select queue 4f4f439c-271b-4fef-b52e-2e5d6ca9b82f in queue table
+* **c** Select QOS 50c7a9a6-9a7b-4c0a-8711-832ee3d26782 in QOS table
 * **d** Push button and a popup "Add queue in QOS" will appear. In this popup, you will see both QOS and Queue UUID that you have selected.
 * **e** Enter a unique mapid for this association ( for example 123 )
