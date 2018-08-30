@@ -12,7 +12,7 @@
 ### 7.4.2 Mapping traffic ingressing port PB with second queue
 
 * **f** Select port PB
-* Under QOS **g** Select mapid 324 ( **d**)
+* Select mapid 234 ( **d**)
 * **h** Press button to generate an openFlow rule
 
 ![qos](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/qosof02.jpg)
