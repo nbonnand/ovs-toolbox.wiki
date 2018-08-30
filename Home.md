@@ -44,4 +44,6 @@
 ### [7.5) Applying QOS to egress port](https://github.com/nbonnand/ovs-toolbox/wiki/Applying-QOS-to-egress-port)
 ### [7.6) Testing QOS - iperf](https://github.com/nbonnand/ovs-toolbox/wiki/Testing-QOS---iperf)
 ### [7.7) Unlinking a queue from QOS](https://github.com/nbonnand/ovs-toolbox/wiki/Unlinking-queue-from-QOS)
+### [7.8) Removing QOS from an egress port](https://github.com/nbonnand/ovs-toolbox/wiki/Removing-QOS-from-an-egress-port)
+
 ### ( Work in progress !!!!!!)
