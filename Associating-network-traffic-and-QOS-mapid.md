@@ -32,3 +32,5 @@ Let's have a look at OpenFlow rules that were just created.
 * **p** This rule tells that traffic that enters OpenFlow port 6 ( aka PB port) will be sent to queue mapid 234
 
 If you want to do something more complex, feel free to edit these rules via this OpenFlow editor !
+
+Finally read next chapter to see how to apply this QOS to an egress port ["Applying-QOS-to-egress-port"](https://github.com/nbonnand/ovs-toolbox/wiki/Applying-QOS-to-egress-port)
