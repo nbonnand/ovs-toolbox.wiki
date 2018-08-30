@@ -12,5 +12,5 @@ Now repeat the process to create another queue with 20000000 in max-rate field.
 At the end, you should have something like this:
 ![new port](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/queue02.jpg)
 
-
+Next we need to define a [QOS](https://github.com/nbonnand/ovs-toolbox/wiki/qos)
 
