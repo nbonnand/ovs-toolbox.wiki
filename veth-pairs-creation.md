@@ -9,7 +9,12 @@ Let's create our first veth pair.
 * **c** Enter p21a
 * **d** Push button to validate
 
-### 8.1.1 veth pair p12b - p21b creation
+### 8.1.2 veth pair p12b - p21b creation
 * **b** Replace p12a by p12b
 * **c** Replace p21a by p21b
 * **d** Push button to validate
+
+### 8.1.3 verification
+![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/bondveth2.jpg)
+* **e** Press button
+* **f** You should see all host interface in Output popup ( including your veth pairs )
