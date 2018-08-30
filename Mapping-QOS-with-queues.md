@@ -17,11 +17,11 @@ In the QOS 50c7a9a6-9a7b-4c0a-8711-832ee3d26782 (**g**) , we can now see that a 
 Repeat the process to map the second queue 1b7e5a8b-6f1e-424c-af09-18c1120c7d73 to the same qos 50c7a9a6-9a7b-4c0a-8711-832ee3d26782 with map id 234
 
 ![qos](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/qosmap03.jpg)
-* **n** Select queue 1b7e5a8b-6f1e-424c-af09-18c1120c7d73 in queues table
-* **o** Select QOS 50c7a9a6-9a7b-4c0a-8711-832ee3d26782 in QOS table
-* **p** Push button and a popup "Add queue in QOS" will appear. In this popup, you will see both QOS and Queue UUID that you have selected.
-* **q** Enter a unique mapid for this association ( for example 234 )
-* Press OK to validate.
+* **m** Select queue 1b7e5a8b-6f1e-424c-af09-18c1120c7d73 in queues table
+* **n** Select QOS 50c7a9a6-9a7b-4c0a-8711-832ee3d26782 in QOS table
+* **o** Push button and a popup "Add queue in QOS" will appear. In this popup, you will see both QOS and Queue UUID that you have selected.
+* **p** Enter a unique mapid for this association ( for example 234 )
+* **q** Press OK to validate.
 At the end, verify that both queues are referenced with their respective mapid under QOS 50c7a9a6-9a7b-4c0a-8711-832ee3d26782
 
 ![qos](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/qosmap04.jpg)
