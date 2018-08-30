@@ -8,3 +8,8 @@
 * **e** Enter a unique mapid for this association ( for example 123 )
 * **f** Press OK to validate.
 
+You should now have something similar to this:
+
+![qos](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/qosmap02.jpg)
+
+In the QOS **g** , we can now see that a queue as been added in the form mapid=queue ( see **h** )
