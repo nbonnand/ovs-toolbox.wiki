@@ -17,3 +17,7 @@ In the QOS 50c7a9a6-9a7b-4c0a-8711-832ee3d26782 (**g**) , we can now see that a 
 Repeat the process to map the second queue 1b7e5a8b-6f1e-424c-af09-18c1120c7d73 to the same qos 50c7a9a6-9a7b-4c0a-8711-832ee3d26782 with map id 234
 
 ![qos](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/qosmap03.jpg)
+
+At the end, verify that both queues are referenced with their respective mapid under QOS 50c7a9a6-9a7b-4c0a-8711-832ee3d26782
+
+![qos](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/qosmap03.jpg)
