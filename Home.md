@@ -45,5 +45,7 @@
 ### [7.6) Testing QOS - iperf](https://github.com/nbonnand/ovs-toolbox/wiki/Testing-QOS---iperf)
 ### [7.7) Unlinking a queue from QOS](https://github.com/nbonnand/ovs-toolbox/wiki/Unlinking-queue-from-QOS)
 ### [7.8) Removing QOS from an egress port](https://github.com/nbonnand/ovs-toolbox/wiki/Removing-QOS-from-an-egress-port)
+### [7.9) Deleting QOS from QOS db](https://github.com/nbonnand/ovs-toolbox/wiki/Deleting-QOS-from-QOS-db)
+### [7.10) Deleting Queue from Queue db](https://github.com/nbonnand/ovs-toolbox/wiki/Deleting-Queue-from-Queue-db)
 
 ### ( Work in progress !!!!!!)
