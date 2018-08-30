@@ -31,4 +31,4 @@ At the end, verify that both queues are referenced with their respective mapid u
 
 ![qos](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/qosmap04.jpg)
 
-Wll see in next chapter how to associate what network traffic with what qos mapid. 
+Will see in next chapter how to associate what network traffic with what qos mapid. 
