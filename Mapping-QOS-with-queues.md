@@ -6,3 +6,5 @@
 * **c** Select QOS 50c7a9a6-9a7b-4c0a-8711-832ee3d26782 in QOS table
 * **d** Push button and a popup "Add queue in QOS" will appear. In this popup, you will see both QOS and Queue UUID that you have selected.
 * **e** Enter a unique mapid for this association ( for example 123 )
+* **f** Press OK to validate.
+
