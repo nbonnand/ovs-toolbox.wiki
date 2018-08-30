@@ -2,7 +2,7 @@
 
 ![new port](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/queue01.jpg)
 
-* **a** Go to Queue tab
+* **a** Go to QOS tab
 * **b** Push button to create a new queue, a popup will appear
 * **c** Enter 10000000 in max-rate field
 * **d** Press Ok
