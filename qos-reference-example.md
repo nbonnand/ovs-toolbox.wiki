@@ -2,6 +2,8 @@
 
  In this QOS chapter, we're going to implement this [example](http://docs.openvswitch.org/en/latest/faq/qos/) shown in Open vSwitch documentation:
 
+[diag](http://docs.openvswitch.org/en/latest/faq/qos/diagqos.jpg)
+
 3 hosts: WorkstationA, WorkstationB, WebServer connected to br0 bridge.
 
 ![new port](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/qos01.jpg)
