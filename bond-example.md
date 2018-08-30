@@ -1,6 +1,6 @@
 ## 8.0 Bond example
 
-In this Bond chapter, we're going to implement this example:
+In this Bond chapter, we're going to implement this topology:
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/bonddiag.jpg)
 * **p12a - p21a** is a veth pair
 * **p12b - p21b** is another veth pair
