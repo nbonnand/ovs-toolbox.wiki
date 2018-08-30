@@ -42,6 +42,6 @@
 ### [7.3) Mapping QOS with Queues](https://github.com/nbonnand/ovs-toolbox/wiki/Mapping-QOS-with-queues)
 ### [7.4) Associating network traffic with QOS mapid](https://github.com/nbonnand/ovs-toolbox/wiki/Associating-network-traffic-and-QOS-mapid)
 ### [7.5) Applying QOS to egress port](https://github.com/nbonnand/ovs-toolbox/wiki/Applying-QOS-to-egress-port)
-### [7.6) Testing QOS - iperf](https://github.com/nbonnand/ovs-toolbox/wiki/Testing-QOS---iperf
+### [7.6) Testing QOS - iperf](https://github.com/nbonnand/ovs-toolbox/wiki/Testing-QOS---iperf)
 
 ### ( Work in progress !!!!!!)
