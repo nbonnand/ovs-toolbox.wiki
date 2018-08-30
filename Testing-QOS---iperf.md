@@ -6,10 +6,10 @@ We are not done ! There is a last thing we need to do!! We need to apply QOS 50c
 
 ![qos](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/iperf02.jpg)
 
-Iperf from WorkstationA to WebServer shows that traffic is now limited to 11.3 Mb/s. 
+Iperf from WorkstationA to WebServer shows that traffic is now limited to 10 Mb/s (iperf shows 11.3 Mb/s. )
 
 ### 7.6.1 iperf test from WorkstationB to WebServer
 
 ![qos](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/iperf03.jpg)
 
-Iperf from WorkstationA to WebServer shows that traffic is now limited to 20.7 Mb/s.
+Iperf from WorkstationA to WebServer shows that traffic is now limited to 10 Mb/s (iperf shows 20.7 Mb/s.)
