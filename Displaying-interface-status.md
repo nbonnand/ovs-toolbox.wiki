@@ -1,4 +1,4 @@
-## 2.4 Displaying interface status
+## 2.4 Displaying interface status and stats
 In this example, we have a Cisco virtual ASA firewall connected to br0.
 
 This ASAv has 3 ports asav01-0, asav01-1 and asav-cons
