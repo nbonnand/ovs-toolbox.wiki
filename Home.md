@@ -1,4 +1,6 @@
-## Welcome to ovs-toolbox wiki!
+![header](https://github.com/nbonnand/ovs-toolbox/wiki/Communication-profiles)
+
+## ovs-toolbox wiki
 ### ovs-toolbox.py is a graphical user interface for local or remote Open vSwitch administration.
 
 ## 1) Communication profiles
