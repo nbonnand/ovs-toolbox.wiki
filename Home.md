@@ -1,4 +1,4 @@
-![header](https://github.com/nbonnand/ovs-toolbox/wiki/Communication-profiles)
+![header](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/header.jpg)
 
 ## ovs-toolbox wiki
 ### ovs-toolbox.py is a graphical user interface for local or remote Open vSwitch administration.
