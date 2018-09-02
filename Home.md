@@ -59,13 +59,13 @@
 ### [8.0) Example](https://github.com/nbonnand/ovs-toolbox/wiki/bond-example)
 ### [8.1) veth pairs creation](https://github.com/nbonnand/ovs-toolbox/wiki/veth-pairs-creation)
 ### [8.2) bond creation](https://github.com/nbonnand/ovs-toolbox/wiki/bond-creation)
-### ( Work in progress !!!!!!)
+### ( Documentation in progress !!!!!!)
 
 ## 9) OpenFlow
-### ( Work in progress !!!!!!)
+### ( Documentation in progress !!!!!!)
 
 ## 10) Docker
-### ( Work in progress !!!!!!)
+### ( Documentation in progress !!!!!!)
 
 ## 11) KVM
-### ( Work in progress !!!!!!)
+### ( Documentation in progress !!!!!!)
