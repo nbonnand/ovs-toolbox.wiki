@@ -7,6 +7,7 @@
 * **d** Bond params you have chosen during B1 creation should be displayed.
 
 ### 8.3.2 network topology verification
+* Select plotnetcfg tab and press refresh.
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/bondplotnetcfg.jpg)
 This automatically generated plotnetcfg graph may be difficult however you can see that B1 from switch br1 and b2 from switch br2 are connected by 2 paths
 * **a** first path through veth pair p12a-p21a
