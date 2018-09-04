@@ -65,6 +65,7 @@
 ### [8.6) Deleting bond configuration](https://github.com/nbonnand/ovs-toolbox/wiki/deleting-bond-configuration)
 
 ## 9) Multicast
+### [9.1) Example](https://github.com/nbonnand/ovs-toolbox/wiki/multicast-example)
 ### ( Documentation in progress !!!!!!)
 
 ## 10) OpenFlow
