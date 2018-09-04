@@ -8,7 +8,7 @@ Let's connect to W1 container (10.0.0.1) and try to ping W2 (10.0.0.2). It works
 ![bondping](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/bonddisable1.jpg)
 Let's shut down p12b interface of bond B1.
 * **a** select p12b
-* **b** Press to shutdown interface
+* **b** Press ![bondping](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/shut.jpg) to shutdown interface
 * **c** Status LEDs become RED and message displays "LINK DOWN" ( **d** )
 
 We notice that pinging from W1 to W2 still works.
@@ -19,16 +19,19 @@ As you can see, it shows that p21b link is down by changing background color of 
 
 ### 8.4.3 Shutting down p12a interface
 ![bondping](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/bonddisableplotnetcfg2.jpg)
+Let's shut down p12b by selecting it and pushing ![bondping](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/shut.jpg)
 Now both p12a and p12a are shut down.
+
 ping from W1 to W2 doesn't work any more.
 
 ### 8.4.4 Reenabling p12b interface
 ![bondping](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/bonddisable2.jpg)
 Let's reenable p12b interface
 * **a** select p12b
-* **b** press to reenable
+* **b** press ![bondping](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/noshut.jpg) to reenable
 
 Now ping works. 
+
 We demonstrated that through bonding, traffic can go either through veth pair p12a-p21a or veth pair p12b-p21b.
 
 
