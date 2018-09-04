@@ -11,6 +11,6 @@ For example, let's delete bond B1.
 * **b** Press ![trash](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/trash.jpg)
 
 ### 8.6.2 Deleting veth pairs p12a-p21a and p12b-21b
-![vethdelete](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/deletevethpairs.jpg
+![vethdelete](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/deletevethpairs.jpg)
 * **c** Enable to display all host interfaces.
 * **d**
