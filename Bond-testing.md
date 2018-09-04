@@ -17,6 +17,11 @@ It is interesting to refresh plotnetcfg display:
 As you can see, it shows that p21b link is down by changing background color of p12b and p21b.
 
 ### 8.4.3 Shutting down p12a interface
+![bondping](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/bonddisableplotnetcfg2.jpg)
+Now both p12a and p12a are shut down. Now ping from W1 to W2 doesn't work any more.
+
+### 8.4.4 Reenabling p12b interface
+If we reenable p12b interface, ping works. 
 
 
 
