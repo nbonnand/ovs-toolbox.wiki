@@ -59,7 +59,7 @@
 ### [8.0) Example](https://github.com/nbonnand/ovs-toolbox/wiki/bond-example)
 ### [8.1) veth pairs creation](https://github.com/nbonnand/ovs-toolbox/wiki/veth-pairs-creation)
 ### [8.2) Bond creation](https://github.com/nbonnand/ovs-toolbox/wiki/bond-creation)
-### [8.2) Verification](https://github.com/nbonnand/ovs-toolbox/wiki/bond-verification)
+### [8.3) Verification](https://github.com/nbonnand/ovs-toolbox/wiki/bond-verification)
 ### ( Documentation in progress !!!!!!)
 
 ## 9) OpenFlow
