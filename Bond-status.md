@@ -1,4 +1,4 @@
-## 8.5 Bond testing
+## 8.6 Bond status
 
 ![bondping](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/bondstatus.jpg)
 To display various information about bond B1:
