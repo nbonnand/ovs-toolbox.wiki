@@ -62,6 +62,7 @@
 ### [8.3) Verification](https://github.com/nbonnand/ovs-toolbox/wiki/bond-verification)
 ### [8.4) Bond testing](https://github.com/nbonnand/ovs-toolbox/wiki/Bond-testing)
 ### [8.5) Bond status](https://github.com/nbonnand/ovs-toolbox/wiki/Bond-status)
+### [8.6) Deleting bond configuration](https://github.com/nbonnand/ovs-toolbox/wiki/deleting-bond-configuration)
 
 ## 9) Multicast
 ### ( Documentation in progress !!!!!!)
