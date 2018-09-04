@@ -2,7 +2,7 @@
 
 ![bonddelete](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/deletebond.jpg)
 
-You can delete a bond port like a normal port.
+You can delete a bond port like any normal port.
 
 For example, let's delete bond B1.
 
