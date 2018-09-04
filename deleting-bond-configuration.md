@@ -15,4 +15,6 @@ For example, let's delete bond B1.
 * **c** Enable to display all host interfaces.
 * **d** Refresh port list
 * **e** Under _HOST
-* **f** select veth12a
+* **f** Select veth12a
+* **g** Select veth12b
+* **h** Delete with ![vethdelete](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/trash.jpg)
