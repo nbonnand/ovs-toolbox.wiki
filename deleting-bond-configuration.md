@@ -13,4 +13,6 @@ For example, let's delete bond B1.
 ### 8.6.2 Deleting veth pairs p12a-p21a and p12b-21b
 ![vethdelete](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/deletevethpairs.jpg)
 * **c** Enable to display all host interfaces.
-* **d**
+* **d** Refresh port list
+* **e** Under _HOST
+* **f** select veth12a
