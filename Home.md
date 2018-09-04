@@ -25,9 +25,9 @@
 ### [2.7) Displaying interface status and stats](https://github.com/nbonnand/ovs-toolbox/wiki/Displaying-interface-status)
 ### [2.7) Disabling/Enabling a port](https://github.com/nbonnand/ovs-toolbox/wiki/Disabling-port)
 ## 3) Graphing Flows
-### [3.1) with NetFlow and NTOP](https://github.com/nbonnand/ovs-toolbox/wiki/NetFlow)
-### [3.2) with sFlow and NTOP](https://github.com/nbonnand/ovs-toolbox/wiki/sFlow)
-### [3.3) with IPFIX](https://github.com/nbonnand/ovs-toolbox/wiki/IPFIX)
+### [3.1) With NetFlow and NTOP](https://github.com/nbonnand/ovs-toolbox/wiki/NetFlow)
+### [3.2) With sFlow and NTOP](https://github.com/nbonnand/ovs-toolbox/wiki/sFlow)
+### [3.3) With IPFIX](https://github.com/nbonnand/ovs-toolbox/wiki/IPFIX)
 
 ## 4) Plotnetcfg
 ### [4.1) Using Plotnetcfg to display network graph](https://github.com/nbonnand/ovs-toolbox/wiki/Plotnetcfg)
@@ -58,7 +58,8 @@
 ## 8) Bond
 ### [8.0) Example](https://github.com/nbonnand/ovs-toolbox/wiki/bond-example)
 ### [8.1) veth pairs creation](https://github.com/nbonnand/ovs-toolbox/wiki/veth-pairs-creation)
-### [8.2) bond creation](https://github.com/nbonnand/ovs-toolbox/wiki/bond-creation)
+### [8.2) Bond creation](https://github.com/nbonnand/ovs-toolbox/wiki/bond-creation)
+### [8.2) Verification](https://github.com/nbonnand/ovs-toolbox/wiki/bond-verification)
 ### ( Documentation in progress !!!!!!)
 
 ## 9) OpenFlow
