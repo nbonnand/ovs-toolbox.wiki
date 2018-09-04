@@ -9,7 +9,7 @@
 * **e** Select "Bond" tab
 * **f** Under _HOST
 * **g** select p12a interface
-* **h** and select ( CONTROL-click) p12b.
+* **h** and select ( CONTROL-click) p12b interface. ( Both need to be selected )
 * **m** Enter a Bond name: B1
 * **n** Select Active-backup
 * **o** Select Active
@@ -22,7 +22,7 @@
 * **r** Refresh display
 * **s** Under _HOST
 * **t** select p21a interface
-* **u** and select ( CONTROL-click) p21b.
+* **u** and select ( CONTROL-click) p21b. (Both need to be selected )
 * **v** Enter a Bond name: B2
 * **w** Select Active-backup
 * **x** Select Active
