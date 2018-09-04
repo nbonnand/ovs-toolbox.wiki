@@ -13,7 +13,7 @@ Let's shut down p12b interface of bond B1.
 
 We notice that pinging from W1 to W2 still works.
 It is interesting to refresh plotnetcfg display: 
-![bondping](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/bonddisableplotnetcfg.jpg
+![bondping](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/bonddisableplotnetcfg.jpg)
 As you can see, it shows that p21b link is down by changing background color of p12b and p21b.
 
 ### 8.4.3 Shutting down p12A interface
