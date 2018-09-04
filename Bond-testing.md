@@ -3,3 +3,17 @@
 ### 8.4.1 ping from W1
 ![bondping](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/bondping01.jpg)
 Let's connect to W1 container (10.0.0.1) and try to ping W2 (10.0.0.2). It works.
+
+### 8.4.2 Shutting down p12b interface
+![bondping](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/bondping01.jpg)
+Let's shut down p12b interface of bond B1.
+* **a** select p12b
+* **b** Press to shutdown interface
+* **c** Status LEDs become RED and message displays "LINK DOWN" ( **d** )
+
+We notice that pinging from W1 to W2 still works.
+### 8.4.3 Shutting down p12A interface
+ ![bondping](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/bonddisable1.jpg
+
+![bondping](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/bonddisableplotnetcfg.jpg
+
