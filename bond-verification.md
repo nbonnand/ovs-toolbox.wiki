@@ -3,7 +3,7 @@
 ### 8.3.1 Bond configuration verification
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/bondb1verif.jpg)
 * **a** Select bridge br1
-* **b** You should now see a port "B1" with 2 subinterfaces (**c**) rattached to it.
+* **b** You should now see a port "B1" with 2 subinterfaces p12a and p12b (**c**) attached to it.
 * **d** Bond params you have chosen during B1 creation should be displayed.
 
 ### 8.3.2 network topology verification
