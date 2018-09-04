@@ -23,7 +23,13 @@ Now both p12a and p12a are shut down.
 ping from W1 to W2 doesn't work any more.
 
 ### 8.4.4 Reenabling p12b interface
-If we reenable p12b interface, ping works. We demonstrated that through bonding, traffic can go either through veth pair p12a-p21a or veth pair p12b-p21b.
+![bondping](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/bonddisable2.jpg)
+Let's reenable p12b interface
+**a** select p12b
+**b** press to reenable
+
+Now ping works. 
+We demonstrated that through bonding, traffic can go either through veth pair p12a-p21a or veth pair p12b-p21b.
 
 
 
