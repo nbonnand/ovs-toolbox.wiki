@@ -61,8 +61,7 @@
 ### [8.2) Bond creation](https://github.com/nbonnand/ovs-toolbox/wiki/bond-creation)
 ### [8.3) Verification](https://github.com/nbonnand/ovs-toolbox/wiki/bond-verification)
 ### [8.4) Bond testing](https://github.com/nbonnand/ovs-toolbox/wiki/Bond-testing)
-
-### ( Documentation in progress !!!!!!)
+### [8.5) Bond status](https://github.com/nbonnand/ovs-toolbox/wiki/Bond-status)
 
 ## 9) OpenFlow
 ### ( Documentation in progress !!!!!!)
