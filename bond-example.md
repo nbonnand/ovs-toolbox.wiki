@@ -9,3 +9,4 @@ In this Bond chapter, we're going to implement this topology:
 * **W1** is a Docker container connected to br1 through port P1
 * **W2** is a Docker container connected to br2 through port P2
 
+In this chapter, I will use veth pairs. Of course, veth pair are not a requirement for bonding. (For example, you can bond real physical interfaces of your host. )
