@@ -2,7 +2,7 @@
 
 ### 8.2.1 Bond B1 creation
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/bondb1.jpg)
-* **a** Select bridge b1
+* **a** Select bridge br1
 * **b** Select "Ports" tab
 * **c** Enable "Display host interfaces"
 * **d** Refresh display
@@ -18,7 +18,7 @@
 
 ### 8.2.2 Bond B2 creation
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/bondb2.jpg)
-* **q** Select bridge b2
+* **q** Select bridge br2
 * **r** Refresh display
 * **s** Under _HOST
 * **t** select p21a interface
