@@ -20,6 +20,7 @@ It is interesting to refresh plotnetcfg display:
 As you can see, it shows that p21b link is down by changing background color of p12b and p21b.
 
 ### 8.4.3 Shutting down p12a interface
+With p12b still being down, we are going to also shut down p12a interface.
 ![bondbroken](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/bonddiagbroken3.jpg)
 ![bondping](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/bonddisableplotnetcfg2.jpg)
 Let's shut down p12b by selecting it and pushing ![bondping](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/src/wiki/shut.jpg)
