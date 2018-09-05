@@ -21,6 +21,6 @@ Here is a brief overview of ovs-toolbox IHM.
 * **q**  **IP** menu: access to common iproute2 tools.
 * **r**  **File** menu: quit ovs-toolbox
 * **s**  **View** menu: customize IHM ( font and icons size, IHM colors )
-* **t**  **About** menu: licencing documentation 
-* **u**  **Communication profile bar** In order to remind you, what host you are logging to, what OvS bridge you are accessing.
-* **x**  **Console Button** This button give you access to Console popup whre you can log  openvswitch/kvm/docker/iproute commands and errors
+* **t**  **About** menu: licensing documentation 
+* **u**  **Communication profile bar** In order to remind you, what host you are currently logging to, what OvS bridge you are accessing.
+* **x**  **Console Button** This button gives you access to Console popup where you can log  openvswitch/kvm/docker/iproute commands and errors
