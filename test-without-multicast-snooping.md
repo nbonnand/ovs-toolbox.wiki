@@ -11,4 +11,4 @@ Then let's have a look at interface statistics.
 * **e** Select delta/s display. It will display a variation/s instead of absolute counters.
 * **f** Push to set the time origin for the variation/s calculation.
 * **g** Refresh regularly
-* You can see that traffic entering into P01 port (**h**) is flooded both to P02 port **m** and P03 port (**n**)
+* You can see that traffic entering into P01 port: 12428 byt/s (**h**) is flooded both to P02 port 12429 byt/s (**m**) and P03 port 12429 byt/s (**n**)
