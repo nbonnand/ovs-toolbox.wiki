@@ -16,7 +16,7 @@ Here is a brief overview of ovs-toolbox IHM.
 * **l** **Manager** menu: Configuration of "Manager" table
 * **m** **Open vSwitch** menu: Configuration of "Open vSwitch" table
 * **n** **Plotnetcfg** menu: graphic diagram of host network with plotnetcfg
-* **o** **Docker** menu: manage your docker containers and image and connect them to your bridge.
+* **o** **Docker** menu: manage your docker containers and images and connect them to your bridge.
 * **p** **KVM** menu: manage your VMs and connect them to your bridge.
 * **q** **IP** menu: access to common iproute2 tools.
 * **r**
