@@ -1,4 +1,4 @@
-### 9.5
+## 9.5 Per port multicast configuration
 
-[Per port multicast configuration](https://github.com/nbonnand/ovs-toolbox/wiki/mcastperport.jpg)
-This was not needed in this chapter, but please note that you can also configure some per port multicast parameters.
+![Per port multicast configuration](https://github.com/nbonnand/ovs-toolbox/wiki/mcastperport.jpg)
+This was not needed in this chapter, however please note that you can also configure some per port multicast parameters.
