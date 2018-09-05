@@ -57,7 +57,7 @@
 ### [7.10) Deleting Queue from Queue db](https://github.com/nbonnand/ovs-toolbox/wiki/Deleting-Queue-from-Queue-db)
 
 
-## 8) Bond
+## 8) Bonding interfaces
 ### [8.0) Example](https://github.com/nbonnand/ovs-toolbox/wiki/bond-example)
 ### [8.1) veth pairs creation](https://github.com/nbonnand/ovs-toolbox/wiki/veth-pairs-creation)
 ### [8.2) Bond creation](https://github.com/nbonnand/ovs-toolbox/wiki/bond-creation)
