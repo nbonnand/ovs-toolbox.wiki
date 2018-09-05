@@ -21,5 +21,6 @@ We can see that traffic is received by port P01 at 12798 byt/sec (**h**) and tha
 
 ### 9.4.3 Additional multicast information
 ![multicastnetwork](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/mcastmdb.jpg)
-
+* **o** Press button
+* **p** Output popup will appear and display information about multicast table of switch br1. We see that last igmp message received by br1 on port P02 (of_number=1002 ) for multicast 226.1.1.1 was 135 second ago. (Without any IGMP message from W02, this information will be destroyed when reaching ageing time=300sec and multicast forwarding stopped.)
 
