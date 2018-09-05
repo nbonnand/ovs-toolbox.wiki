@@ -3,7 +3,7 @@
 Here is a brief overview of ovs-toolbox IHM.
 
 ![Communication profiles main tab](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/overview.jpg)
-* **a** **COMM menu**: configuration of protocol (ssh, , etc) to access host where your switch is.
+* **a** **COMM ** menu: configuration of protocol (ssh, , etc) to access host where your switch is.
 * **b** **Ports** menu: all "per port" configuration ( vlan, trunk, mirror, mcast qos, bonding, stp,..)
 * **c** **Mcast** menu: global multicast configuration
 * **d** **STP** menu: global spanning tree configuration ( STP or RSTP )
@@ -11,13 +11,13 @@ Here is a brief overview of ovs-toolbox IHM.
 * **f** **QOS** menu: QOS configuration ( queues creation, qos creation,..)
 * **g** **OpenFlow** menu: Edition of OpenFlow rules
 * **h** **Bridge** menu: Configuration of "Bridge" table.
-* **j**
-* **k**
-* **l**
-* **m**
-* **n**
-* **o**
-* **p**
+* **j** **SSL** menu: Configuration of "SSL" table
+* **k** **Controller** menu: Configuration of "Controller" table
+* **l** **Manager** menu: Configuration of "Manager" table
+* **m** **Open vSwitch** menu: Configuration of "Open vSwitch" table
+* **n** **Plotnetcfg** menu: graphic diagram of host network with plotnetcfg
+* **o** **Docker** menu: manage your docker containers and image and connect them to your bridge.
+* **p** **KVM** menu: manage your VMs and connect them to your bridge.
 * **q**
 * **r**
 * **s**
