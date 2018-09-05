@@ -7,7 +7,7 @@
 ### ovs-toolbox.py is a graphical user interface for local or remote Open vSwitch administration.
 
 ## O) ovs-toolbox overview
-### [1.1) IHM main menu](https://github.com/nbonnand/ovs-toolbox/wiki/IHM-main_menu)
+### [0.1) IHM main menu](https://github.com/nbonnand/ovs-toolbox/wiki/IHM-main_menu)
 ## 1) ovs-toolbox communication profiles
 ### [1.1) Purpose of communication profiles](https://github.com/nbonnand/ovs-toolbox/wiki/Communication-profiles)
 ### [1.2) ssh host access profile example](https://github.com/nbonnand/ovs-toolbox/wiki/ssh-access-profile-example)
