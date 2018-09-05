@@ -18,7 +18,7 @@ Here is a brief overview of ovs-toolbox IHM.
 * **n** **Plotnetcfg** menu: graphic diagram of host network with plotnetcfg
 * **o** **Docker** menu: manage your docker containers and image and connect them to your bridge.
 * **p** **KVM** menu: manage your VMs and connect them to your bridge.
-* **q**
+* **q** **IP** menu: access to common iproute2 tools.
 * **r**
 * **s**
 * **x**
