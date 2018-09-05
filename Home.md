@@ -68,10 +68,10 @@
 
 ## 9) Multicast
 ### [9.1) Example](https://github.com/nbonnand/ovs-toolbox/wiki/multicast-example)
-### [9.2) Test without multicast snooping](https://github.com/nbonnand/ovs-toolbox/wiki/test-without-multicast-snooping)
+### [9.2) Test with multicast snooping disabled](https://github.com/nbonnand/ovs-toolbox/wiki/test-without-multicast-snooping)
 ### [9.3) Multicast snooping configuration](https://github.com/nbonnand/ovs-toolbox/wiki/multicast-configuration)
-### [9.4) Test with multicast snooping](https://github.com/nbonnand/ovs-toolbox/wiki/test-with-multicast-snooping)
-### ( Documentation in progress !!!!!!)
+### [9.4) Test with multicast snooping enabled](https://github.com/nbonnand/ovs-toolbox/wiki/test-with-multicast-snooping)
+### [9.5) Per port multicast configuration](https://github.com/nbonnand/ovs-toolbox/wiki/Per-port-multicast-configuration)
 
 ## 10) OpenFlow
 ### ( Documentation in progress !!!!!!)
