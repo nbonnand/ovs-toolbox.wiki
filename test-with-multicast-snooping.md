@@ -19,5 +19,7 @@ br1 bridge instantly reacts after receiving this IGMP packet and enables forward
 * **g** Wait a little and refresh.
 We can see that traffic is received by port P01 at 12798 byt/sec (**h**) and that this traffic is forwarded to P02 (**m**) but not to P03 (**n**) which is exactly what we want.
 
-* **n**
+### 9.4.3 Additional multicast information
+![multicastnetwork](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/mcastmdb.jpg)
+
 
