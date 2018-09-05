@@ -3,7 +3,7 @@
 Here is a brief overview of ovs-toolbox IHM.
 
 ![Communication profiles main tab](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/overview.jpg)
-* **a**  **COMM** menu: configuration of protocol (ssh, , etc) to access host where your switch is.
+* **a**  **COMM** menu: configuration of method (ip, login, ssh, sudo, etc..) to access hosts where your Open vSwitch are located.
 * **b**  **Ports** menu: all "per port" configuration ( vlan, trunk, mirror, multicast, qos, bonding, stp,..)
 * **c**  **Mcast** menu: global multicast configuration
 * **d**  **STP** menu: global spanning tree configuration ( STP or RSTP )
