@@ -19,6 +19,8 @@ Here is a brief overview of ovs-toolbox IHM.
 * **o** **Docker** menu: manage your docker containers and images and connect them to your bridge.
 * **p** **KVM** menu: manage your VMs and connect them to your bridge.
 * **q** **IP** menu: access to common iproute2 tools.
-* **r**
-* **s**
-* **x**
+* **r** **File** menu: quit ovs-toolbox
+* **s** **View** menu: customize IHM ( font and icons size, IHM colors )
+* **t** **About** menu: licencing documentation 
+* **u** **Communication profile bar** In order to remind you, what host you are logging to, what OvS bridge you are accessing.
+* **x** **Console Button** This button give you access to Console popup whre you can log  openvswitch/kvm/docker/iproute commands and errors
