@@ -34,4 +34,12 @@ Note that you can repeat last steps as much as you want, if, for example, you ne
 * multiple ipv6 addresses
 * multiple static routes
 
+### 11.3.5 Applying config
+![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernet04.jpg)
+* **w1**
+* **w2**
+* **w3**
+* **x**
+* **y1**
+* **y2**
 
