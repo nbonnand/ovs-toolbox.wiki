@@ -36,10 +36,10 @@ Note that you can repeat last steps as much as you want, if, for example, you ne
 
 ### 11.3.5 Applying config
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernet04.jpg)
-* **w1**
-* **w2**
-* **w3**
-* **x**
-* **y1**
-* **y2**
+* **w1** In the table, you should now see an interface P01
+* **w2** ip addr config associated with P01
+* **w3** route associate dwith P01
+* **x** Press to apply this network template to current container ALP on bridge br0
+* **y1** (optional ) you can save this network template in order to reuse it another day.
+* **y2** ( optional) you can load an already saved network template.
 
