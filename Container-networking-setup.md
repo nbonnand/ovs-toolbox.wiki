@@ -18,3 +18,15 @@ Now we are going to create a network interface for our container !
 * **m** Select "addr"
 * **n** Choose a network ip / mask. ( Don't forget mask !!!)
 * **o** Validate
+
+### 11.3.3 Default route config
+![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernet03.jpg)
+* **p** You should see here ip net config you have configured in 11.3.2
+* **q** Press buttob to launch again Docker net editor
+* **r** Select "Default route"
+* **s** Enter 'default'
+* **t** Enter gateway ip
+* **u** Validate
+
+
+
