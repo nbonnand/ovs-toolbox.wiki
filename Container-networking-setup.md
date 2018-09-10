@@ -49,5 +49,10 @@ We can see that a P01 port has been created on bridge br0.
 
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetverif02.jpg)
 Let's connect to container ALP.
-* ip addr shows a eth0 interface with address 192.168.0.1/24
+* ip addr shows a eth0 interface with mac aa:00:00:00:00:01 and address 192.168.0.1/24
 * ip route shows our default route to 192.168.0.254
+
+Let's have a look to plotnetcfg:
+
+![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetverif03.jpg)
+We can see that link created was tagged with tag 100 as expected.
