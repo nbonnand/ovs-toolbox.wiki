@@ -28,5 +28,6 @@ Now we are going to create a network interface for our container !
 * **t** Enter gateway ip
 * **u** Validate
 
+Note that you can repeat this step as much as you want, if you need to define several ipv4 addresses or/and several ipv6 addresses for this interface.
 
 
