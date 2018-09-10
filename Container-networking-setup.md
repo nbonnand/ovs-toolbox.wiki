@@ -43,3 +43,11 @@ Note that you can repeat last steps as much as you want, if, for example, you ne
 * **y1** (optional ) you can save this network template in order to reuse it another day.
 * **y2** ( optional) you can load an already saved network template.
 
+### 11.3.6 Checking networking
+![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetverif01.jpg)
+We can see that a P01 port has been created on bridge br0.
+
+![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetverif02.jpg)
+Let's connect to container ALP.
+* ip addr shows a eth0 interface with address 192.168.0.1/24
+* ip route shows our default route to 192.168.0.254
