@@ -11,6 +11,8 @@ Select the image you want to use.
 * **e** Select 'docker run' tab
 * **f** Enter a name for your container, for example ALP
 * **g** Enter some run options and run command ( you can import some options template from **h**. Alternatively you can export your favorite options with **j**. )
+
+Please note that we are choosing here option `--net none` in order to prevent automatic network setup ( We are going to do it manually in next chapter ! ) 
 * **k** Image you have selected at step **d** is shown here. (If you want to change it go back to step **d** )
 * **m** Press in order to run container ALP
 
