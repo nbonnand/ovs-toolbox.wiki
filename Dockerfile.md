@@ -6,8 +6,10 @@ If you don't have any docker image, you can build one with a dockerfile.
 * **b** Select "Docker image" tab
 * **c** Enter a name for your new image: for example "fedora01"
 
-Use dockerfile editor to create a dockerfile: buttons **d** **e** to add or remove lines, buttons **f** **g** to move line up or down 
+Use dockerfile editor to create a dockerfile: buttons **d** **e** to add or remove lines, buttons **f** **g** to move line up or down
+
 **j** Click on a line and enter text following dockerfile usual syntax. First column is for dockerfie commands (Begin to type, command autocompletion will help you...). Second column is for dockerfile command arguments.
+
 Find below an example of dockerfile syntax for a fedora image:
 ```dockerfile
 FROM docker.io/fedora
