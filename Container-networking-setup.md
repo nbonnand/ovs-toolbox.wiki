@@ -28,6 +28,10 @@ Now we are going to create a network interface for our container !
 * **t** Enter gateway ip
 * **u** Validate
 
-Note that you can repeat this step as much as you want, if you need to define several ipv4 addresses or/and several ipv6 addresses for this interface.
+### 11.3.4 Additional ip or routes
+Note that you can repeat this step as much as you want, if, for example, you need to define for eth0:
+* multiple ipv4 addresses
+* multiple ipv6 addresses
+* multiple static routes
 
 
