@@ -4,9 +4,10 @@ If you don't have any docker image, you can build one with a dockerfile.
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockerfile01.png)
 * **a** Select "Docker" tab
 * **b** Select "Docker image" tab
-* **c** Push button to add line to Dockerfile table.
-* **z** If you want a dockerfile template you can import one with this button.
-* **d** Fill this table following dockerfile usual syntax. First column is for dockerfie commands (Begin to type, command autocompletion will help you...). Second column is for dockerfile command arguments.
+* **c** Enter a name for your new image: for example "fedora01"
+Use dockerfile editor to create a dockerfile: buttons **d** **e** to add or remove lines, buttons **f** **g** to move line up or down 
+**j** Click on a line and enter text following dockerfile usual syntax. First column is for dockerfie commands (Begin to type, command autocompletion will help you...). Second column is for dockerfile command arguments.
+Find below an example of dockerfile syntax for a fedora image:
 ```dockerfile
 FROM docker.io/fedora
 RUN dnf -y update iproute \
@@ -42,9 +43,9 @@ RUN setcap cap_net_raw,cap_net_admin+p /usr/bin/ping
 #EXPOSE 5001
 CMD ["/bin/bash"]
 ```
-* **e** Give a name to tag this image 
-* **f** Press button to create image.
-* **w** Note that you can save your dockerfile to a file in order to reuse it another time.
+* **h** You can also import some dockerfile from your dockerfile library. 
+* **m** Press button to create image.
+* **n** Note that you can save your dockerfile to your dockerfile library in order to reuse it later.
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockerfile02.png)
 
 A popup will appear to inform you about the docker image logs file location. Validate to acknowledge. As image creation can take a long time, it can be a good idea to watch these logs carefully. ( Suggestion: Go into a terminal and do a **tail -f** of the given log file path)
