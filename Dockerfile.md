@@ -45,7 +45,7 @@ RUN setcap cap_net_raw,cap_net_admin+p /usr/bin/ping
 #EXPOSE 5001
 CMD ["/bin/bash"]
 ```
-* **h** You can also import some dockerfile from your dockerfile library. 
+* **h** You can also import some already made dockerfile from your dockerfile library. 
 * **m** Press button to create image.
 * **n** Note that you can save your dockerfile to your dockerfile library in order to reuse it later.
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockerfile02.png)
