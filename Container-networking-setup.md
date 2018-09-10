@@ -22,7 +22,7 @@ Now we are going to create a network interface for our container !
 ### 11.3.3 Default route config
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernet03.jpg)
 * **p** You should see here ip net config you have configured in 11.3.2
-* **q** Press buttob to launch again Docker net editor
+* **q** Press button to launch again Docker net editor
 * **r** Select "Default route"
 * **s** Enter 'default'
 * **t** Enter gateway ip
@@ -45,7 +45,7 @@ Note that you can repeat last steps as much as you want, if, for example, you ne
 
 ### 11.3.6 Checking networking
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetverif01.jpg)
-We can see that a P01 port has been created on bridge br0.
+We can see that a P01 port with openflow number 1001 has been created on bridge br0.
 
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetverif02.jpg)
 Let's connect to container ALP.
