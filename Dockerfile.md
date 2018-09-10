@@ -54,5 +54,5 @@ CMD ["/bin/bash"]
 A popup will appear to inform you about the docker image log file path. Validate to acknowledge. As image creation can take a long time, it can be a good idea to watch these logs carefully. ( Suggestion: go into a terminal and **tail -f** the given log file path)
 
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockerfile03.png)
-* **g** Refresh Docker image list ( several times if needed )
-* **h** After a while you should see your freshly built docker image.
+* **p** Refresh Docker image list ( several times if needed )
+* **q** After a while you should see your freshly built docker image.
