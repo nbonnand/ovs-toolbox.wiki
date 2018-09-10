@@ -48,9 +48,10 @@ CMD ["/bin/bash"]
 * **h** You can also import some already made dockerfile from your dockerfile library. 
 * **m** Press button to create image.
 * **n** Note that you can save your dockerfile to your dockerfile library in order to reuse it later.
+
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockerfile02.png)
 
-A popup will appear to inform you about the docker image logs file location. Validate to acknowledge. As image creation can take a long time, it can be a good idea to watch these logs carefully. ( Suggestion: Go into a terminal and do a **tail -f** of the given log file path)
+A popup will appear to inform you about the docker image log file path. Validate to acknowledge. As image creation can take a long time, it can be a good idea to watch these logs carefully. ( Suggestion: go into a terminal and **tail -f** the given log file path)
 
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockerfile03.png)
 * **g** Refresh Docker image list ( several times if needed )
