@@ -79,7 +79,7 @@
 ## 11) Docker
 ### [11.1) Dockerfile](https://github.com/nbonnand/ovs-toolbox/wiki/Dockerfile)
 ### [11.2) Container creation](https://github.com/nbonnand/ovs-toolbox/wiki/Container-creation)
-### [11.3) Container networking](https://github.com/nbonnand/ovs-toolbox/wiki/Container-networking setup)
+### [11.3) Container networking](https://github.com/nbonnand/ovs-toolbox/wiki/Container-networking-setup)
 
 ### ( Documentation in progress !!!!!!)
 
