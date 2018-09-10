@@ -6,7 +6,41 @@ If you don't have any docker image, you can build one with a dockerfile.
 * **b** Select "Docker image" tab
 * **c** Push button to add line to Dockerfile table.
 * **z** If you want a dockerfile template you can import one with this button.
-* **d** Fill this table following dockerfile usual syntax.
+* **d** Fill this table following dockerfile usual syntax. First column is for dockerfie commands (Begin to type, command autocompletion will help you...). Second column is for dockerfile command arguments.
+```
+FROM docker.io/fedora
+RUN dnf -y update iproute \
+	   openssh-clients \
+	   wget \
+	   curl \
+	   iputils \
+	   traceroute \
+	   iperf \
+	   wireshark \
+	   tcpdump \
+	   procps-ng \
+	   scapy \    
+	   lighttpd
+RUN dnf -y install iproute \
+	   openssh-clients \
+	   wget \
+	   curl \
+	   iputils \
+	   traceroute \
+	   iperf \
+	   wireshark \
+	   tcpdump \
+	   procps-ng \
+	   scapy \
+	   net-tools \
+	   lsof \		
+	   lighttpd \
+	   udpcast
+RUN setcap cap_net_raw,cap_net_admin+p /usr/bin/ping
+#EXPOSE 80
+#EXPOSE 5001
+CMD ["/bin/bash"]
+```
 * **e** Give a name to tag this image 
 * **f** Press button to create image.
 * **w** Note that you can save your dockerfile to a file in order to reuse it another time.
@@ -16,4 +50,4 @@ A popup will appear to inform you about the docker image logs file location. Val
 
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockerfile03.png)
 * **g** Refresh Docker image list ( several times if needed )
-* **h** After a while you should see your freshly built docker image
+* **h** After a while you should see your freshly built docker image.
