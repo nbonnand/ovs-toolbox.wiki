@@ -55,4 +55,4 @@ Let's connect to container ALP.
 
 Let's have a look at plotnetcfg:
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetverif03.jpg)
-We can see that link created was tagged with tag 100 as expected.
+We can see that P01 is tagged with tag 100 as expected.
