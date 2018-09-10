@@ -5,4 +5,4 @@ Select the image you want to use.
 * **a** Go to "Docker" tab
 * **b** Go to "Docker run" tab
 * **c** Refresh image list
-* **d** Select image you want to use. Here we are going to use **alpine01**
+* **d** Select image you want to use. Here we are going to use **alpine**
