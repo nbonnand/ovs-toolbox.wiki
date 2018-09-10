@@ -19,7 +19,9 @@ RUN dnf -y update iproute \
 	   wireshark \
 	   tcpdump \
 	   procps-ng \
-	   scapy \    
+	   scapy \  
+  	   net-tools \
+	   lsof \	
 	   lighttpd
 RUN dnf -y install iproute \
 	   openssh-clients \
@@ -34,8 +36,7 @@ RUN dnf -y install iproute \
 	   scapy \
 	   net-tools \
 	   lsof \		
-	   lighttpd \
-	   udpcast
+	   lighttpd
 RUN setcap cap_net_raw,cap_net_admin+p /usr/bin/ping
 #EXPOSE 80
 #EXPOSE 5001
