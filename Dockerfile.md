@@ -8,6 +8,7 @@ If you don't have any docker image, you can build one with a dockerfile.
 * **d** Fill this table following dockerfile usual syntax.
 * **e** Give a name to tag this image 
 * **f** Press button to create image.
+* **z** Note that you can save your dockerfile to a file in order to reuse it another time.
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockerfile02.png)
 
 A popup will appear to inform you about the docker image logs file location. Validate to acknowledge. As image creation can take a long time, it can be a good idea to watch these logs carefully. ( Suggestion: Go into a terminal and do a **tail -f** of the given log file path)
