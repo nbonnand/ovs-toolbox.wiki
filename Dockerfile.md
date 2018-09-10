@@ -7,7 +7,7 @@ If you don't have any docker image, you can build one with a dockerfile.
 * **c** Push button to add line to Dockerfile table.
 * **z** If you want a dockerfile template you can import one with this button.
 * **d** Fill this table following dockerfile usual syntax. First column is for dockerfie commands (Begin to type, command autocompletion will help you...). Second column is for dockerfile command arguments.
-```
+```dockerfile
 FROM docker.io/fedora
 RUN dnf -y update iproute \
 	   openssh-clients \
