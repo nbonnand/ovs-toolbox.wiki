@@ -65,5 +65,6 @@ Let's connect to ALP07 container via a terminal.
 * **n** eth0 has requested mac adress aa:00:00:00:00:07 
 * **o** eth0 has requested ip address 192.168.100.7
 * **p** ALP07 container can ping ALP09 ( 192.168.100.9 )
+* **q** default route is correct
 
 That's perfect ! 
