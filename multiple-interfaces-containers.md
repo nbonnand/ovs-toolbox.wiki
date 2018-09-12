@@ -5,7 +5,7 @@ It's possible to create containers with multiple interfaces and multiple ip addr
 Let's look at the following example, where our container will have interfaces eth0, eth1 and eth2.
  
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetmulti02.jpg)
-* **a** [plus](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/plus.jpg) was pressed 3 times to create eth0, eth1 and eth2
+* **a** ![plus](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/plus.jpg) was pressed 3 times to create eth0, eth1 and eth2
 * **b** interface eth0 ( currently selected )
 * **c** interface eth1 
 * **d** interface eth2
