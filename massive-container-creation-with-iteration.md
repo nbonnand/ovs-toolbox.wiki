@@ -28,7 +28,7 @@ We want to iterate on
 * **c** mac address
 * **d** openflow port number
 * **e** ip address
-* **f** press to iterate container creation, a popup will appear:
+* **f** press ![plus](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/iterc.jpg) to iterate container creation, a popup will appear:
 
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetiter02.jpg)
 * **f1** Select iteration mode "$$ anywhere"
@@ -44,7 +44,7 @@ We'll see in section 11.4.3 how to iterate networking setup.
 
 ### 11.4.3 Container networking setup iteration
 
-* **g** Press network iteration button and docker net iteration popup will appear. Fields should already be pre-filled with same values as docker container creation iteration.
+* **g** Press ![plus](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/itern.jpg)  and docker net iteration popup will appear. Fields should already be pre-filled with same values as docker container creation iteration.  Please note that ![plus](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/itern.jpg) is for container network setup iteration whereas ![plus](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/iterc.jpg) is for container creation iteration.
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetiter04.jpg)
 * **g1** iteration mode "$$ anywhere" 
 * **g2** 04
