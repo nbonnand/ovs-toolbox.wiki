@@ -51,7 +51,7 @@ We also need to iterate networking.
 ### 11.4.3 Verification
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetiter05.jpg)
 * **h0** Go to Port tab
-* **h1** YOu should see 8 ports P04 to P11 in port list.
-* **h2** note that each port as the required openflow number ( 1004, 1005, etc... )
+* **h1** You should see 8 ports P04 to P11 in port list.
+* **h2** and **h4**  note that each port as the required openflow number ( 1004, 1005, etc... )
 
 
