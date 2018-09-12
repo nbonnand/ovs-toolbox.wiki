@@ -59,4 +59,11 @@ We'll see in section 11.4.3 how to iterate networking setup.
 
 Let's connect to ALP07 container via a terminal.
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetiter06.jpg)
+* **k** docker container attach ALP07
+* **l** Let's list interfaces address information
+* **m** We see that our interface is called eth0 as requested.
+* **n** eth0 has requested mac adress aa:00:00:00:00:07 
+* **o** eth0 has requested ip address 192.168.100.7
+* **p** ALP07 container can ping ALP09 ( 192.168.100.9 )
 
+That's perfect ! 
