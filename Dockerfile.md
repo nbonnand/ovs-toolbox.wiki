@@ -46,7 +46,7 @@ RUN setcap cap_net_raw,cap_net_admin+p /usr/bin/ping
 CMD ["/bin/bash"]
 ```
 
-Be sure to always include packages **bash** and **iproute**, because ovs-toolbox is going to use them to configure networking inside container !  
+Be sure to always include packages provinding **bash** and **ip** commands, because ovs-toolbox is going to use them to configure networking inside container !  
 
 * **h** You can also import some already made dockerfile from your dockerfile library. 
 * **m** Press button to create image.
