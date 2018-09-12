@@ -39,7 +39,7 @@ Note that you can repeat last steps as much as you want, if, for example, you ne
 * **w1** In the table, you should now see an interface P01,
 * **w2** ip address config associated with P01
 * **w3** route associated with P01
-* **x** Press to apply this network template to current container ALP (**x1**) on bridge br0 (**x2**)
+* **x** Press ![link](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/link.jpg) to apply this network template to current container ALP (**x1**) on bridge br0 (**x2**)
 * **y1** (optional ) you can save this network template in order to reuse it another day.
 * **y2** ( optional) you can load an already saved network template.
 
