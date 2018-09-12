@@ -16,6 +16,9 @@ In this example, we want to launch 8 containers ALP4 to ALP11 from alpine docker
 | ALP10 | P10 | aa:00:00:00:00:10 | 192.168.100.10 | 1010 | 100 | 192.168.0.254 |
 | ALP11 | P11 | aa:00:00:00:00:11 | 192.168.100.11 | 1011 | 100 | 192.168.0.254 |
 
+( With iteration method, you can create a maximum of 99 docker containers in one single button click. ) 
+
+
 ### 11.4.2 Container creation iteration
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetiter01.jpg)
 As in previous chapter, create an interface, a net associated with this interface and a default route; however write $$ placeholder anywhere where you want iteration process to take place.
