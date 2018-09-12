@@ -83,7 +83,5 @@
 ### [11.4) Massive container creation with iteration](https://github.com/nbonnand/ovs-toolbox/wiki/massive-container-creation-with-iteration)
 ### [11.5) Multiple interfaces containers](https://github.com/nbonnand/ovs-toolbox/wiki/multiple-interfaces-containers)
 
-### ( Documentation in progress !!!!!!)
-
 ## 12) KVM
 ### ( Documentation in progress !!!!!!)
