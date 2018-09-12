@@ -10,7 +10,7 @@ Let's look at the following example, where our container will have interfaces et
 * **c** interface eth1 
 * **d** interface eth2
 * **e** In the right panel, you can see ip addresses and routes associated with currently selected interface. 
-Associated with eth0, we have an ipv4  192.168.1/24 and a default route
+Associated with eth0, we have an ipv4  192.168.100.1/24 and a default route 192.168.100.254.
 
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetmulti03.jpg)
 Associated with eth0, we have
