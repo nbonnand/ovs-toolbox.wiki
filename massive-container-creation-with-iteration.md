@@ -48,3 +48,7 @@ We also need to iterate networking.
 * **g3** 11
 * **g4** Validate
 
+### 11.4.3 Verification
+![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetiter05.jpg)
+YOu should see 8 ports P04 to P11 in port list.
+
