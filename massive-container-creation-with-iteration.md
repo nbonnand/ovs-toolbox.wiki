@@ -27,13 +27,20 @@ We want to iterate on
 * **f** press to iterate container creation, a popup will appear:
 
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetiter02.jpg)
-* **g1** Select iteration mode "$$ anywhere"
-* **g2** Enter 04
-* **g3** Enter 11
-* **g4** Validate
+* **f1** Select iteration mode "$$ anywhere"
+* **f2** Enter 04
+* **f3** Enter 11
+* **f4** Validate
+
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetiter03.jpg)
 You should now see 8 running containers in Docker table, named ALP04, ALP05,...ALP11.
 Currently their are running without any network because of `--net none` docker option.
 
 We also need to iterate networking.
-* **f** Press network iteration button
+* **g** Press network iteration button and docker net iteration popup will appear. Fields should already be pre-filled with same values as docker container creation iteration.
+![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetiter04.jpg)
+* **g1** iteration mode "$$ anywhere" 
+* **g2** 04
+* **g3** 11
+* **g4** Validate
+
