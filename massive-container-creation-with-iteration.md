@@ -16,6 +16,7 @@ In this example, we want to launch 8 containers ALP4 to ALP11 from alpine docker
 | ALP10 | P10 | aa:00:00:00:00:10 | 192.168.100.10 | 1010 | 100 | 192.168.0.254 |
 | ALP11 | P11 | aa:00:00:00:00:11 | 192.168.100.11 | 1011 | 100 | 192.168.0.254 |
 
+### 11.4.2 Container creation iteration
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetiter01.jpg)
 As in previous chapter, create an interface, a net associated with this interface and a default route; however write $$ placeholder anywhere where you want iteration process to take place.
 We want to iterate on 
@@ -37,6 +38,9 @@ You should now see 8 running containers in Docker table, named ALP04, ALP05,...A
 Currently their are running without any network because of `--net none` docker option.
 
 We also need to iterate networking.
+
+### 11.4.3 Container networking setup  iteration
+
 * **g** Press network iteration button and docker net iteration popup will appear. Fields should already be pre-filled with same values as docker container creation iteration.
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetiter04.jpg)
 * **g1** iteration mode "$$ anywhere" 
