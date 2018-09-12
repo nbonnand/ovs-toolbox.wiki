@@ -13,9 +13,15 @@ Let's look at the following example, where our container will have interfaces et
 Associated with eth0, we have an ipv4  192.168.100.1/24 and a default route 192.168.100.254.
 
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetmulti03.jpg)
-Associated with eth0, we have
+Associated with eth1, we have an ipv6 address  fdf3:b000::8/64
 
 
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetmulti03.jpg)
-Here you can see ip addresses and routes associated interface eth2.
+Associated with eth2, we have:
+* an ipv6 address fdf3:e000::5/64
+* an ipv4 address 172.21.35.1/24
+* an ipv4 route 10.0.0.0/16 via 172.21.35.254
+* an ipv4 route 10.1.0.0/16 via 172.21.35.254
+
+Let's have a look at a container created with this network template: 
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetmulti01.jpg)
