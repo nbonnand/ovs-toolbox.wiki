@@ -40,9 +40,9 @@ We want to iterate on
 You should now see 8 running containers in Docker table, named ALP04, ALP05,...ALP11.
 Currently their are running without any network because of `--net none` docker option.
 
-We also need to iterate networking.
+We'll see in section 11.4.3 how to iterate networking setup.
 
-### 11.4.3 Container networking setup  iteration
+### 11.4.3 Container networking setup iteration
 
 * **g** Press network iteration button and docker net iteration popup will appear. Fields should already be pre-filled with same values as docker container creation iteration.
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetiter04.jpg)
