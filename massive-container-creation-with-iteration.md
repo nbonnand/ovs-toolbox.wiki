@@ -3,7 +3,7 @@
 ### 11.4.1 Method with $$ placeholder pattern
 When we need to create several container, it can be tedious to manually name each OvS port, to define each ip, each OpenFlow port number, each mac address, fortunately you can write a template with $$ placeholder pattern and iterate.
 
-In this example, we want to launch 8 containers ALP4 to ALP11 and connect them to br0 bridge with following network parameters:
+In this example, we want to launch 8 containers ALP4 to ALP11 from alpine docker image and connect them to br0 bridge with following network parameters:
 
 | Container | Port | Mac eth0 | ip eth0 | ofport | vlan | gateway |
 | --- | --- | --- | --- | --- | --- | --- |
