@@ -82,6 +82,8 @@
 ### [11.3) Container networking setup](https://github.com/nbonnand/ovs-toolbox/wiki/Container-networking-setup)
 ### [11.4) Massive container creation with iteration](https://github.com/nbonnand/ovs-toolbox/wiki/massive-container-creation-with-iteration)
 ### [11.5) Multiple interfaces containers](https://github.com/nbonnand/ovs-toolbox/wiki/multiple-interfaces-containers)
+### [11.6) Inspecting a container](https://github.com/nbonnand/ovs-toolbox/wiki/inspecting-a-container)
+### [11.7) Stopping, removing containers](https://github.com/nbonnand/ovs-toolbox/wiki/stopping-removing-containers)
 
 ## 12) KVM
 ### ( Documentation in progress !!!!!!)
