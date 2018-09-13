@@ -41,6 +41,6 @@ ovs-toolbox will launch following command in order to create ASAV01 VM:
 ```
 sudo -n virt-install --name ASAV01 --ram 1024 --vcpu 1 --disk path=/home/vm/asav01.qcow2,format=qcow2,device=disk,bus=ide,cache=none --disk path=/home/vm/asav_day0-iso,format=iso,device=cdrom --network bridge=br0,model=virtio,virtualport_type=openvswitch,target=asav01-cons --network bridge=br0,model=virtio,virtualport_type=openvswitch,target=asav01-0 --network bridge=br0,model=virtio,virtualport_type=openvswitch,target=asav01-1 --connect qemu:///system --cpu host --arch x86_64 --machine pc-1.0 --os-type linux --os-variant generic --noacpi --virt-type kvm --import --console pty,target_type=virtio --serial tcp,host=127.0.0.1:4554,mode=bind,protocol=telnet --noautoconsole
 ```
-
-Launch **virt-manager** to follow launch status of this VM:
+<br/><br/>
+Let's Launch **virt-manager** [http://virt-manager.org/](http://virt-manager.org/) to follow launch status of this VM:
 ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/kvmrun01.jpg)
