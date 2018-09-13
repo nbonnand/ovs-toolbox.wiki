@@ -6,12 +6,13 @@
 * **c** Enter VM name
 * **d** Enter VM memory
 * **e** Enter VM vcpu
+
+## 12.1.1 Disk image configuration
 * **f** In order to define disk config, you can press ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/plusbox.jpg).
 
 A popup **virt network wizzard** will guide you to enter disk parameters ( press **g** if you want to directly create a new line without wizzard help ):
-![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/kvmnet.jpg).
+![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/kvmdisk.jpg).
 
-## 12.1.1 Disk image configuration
 * **h** Main VM disk has been defined as a qcow2 file located at /home/vm/asav01.qcow2
 * **k** cdrom disk has been defined as an iso file located at /home/vm/asav_day0-iso. 
 ( This iso file is used for first time configuration of an ASv firewall. It contains initial configuration )
