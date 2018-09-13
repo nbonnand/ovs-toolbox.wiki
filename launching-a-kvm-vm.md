@@ -11,7 +11,7 @@
 ## 12.1.1 Disk image configuration
 * **f** In order to define disk config, you can press ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/plusbox.jpg).
 
-A popup **virt network wizzard** will guide you to enter disk parameters ( press **g** if you want to directly create a new line without wizzard help ):
+A popup **virt disk wizzard** will guide you to enter disk parameters ( press **g** if you want to directly create a new disk entry without wizzard help ):
 ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/kvmdisk.jpg).
 
 * **h** Main VM disk has been defined as a qcow2 file located at /home/vm/asav01.qcow2
@@ -19,3 +19,7 @@ A popup **virt network wizzard** will guide you to enter disk parameters ( press
 ( This iso file is used for first time configuration of an ASv firewall. It contains initial configuration )
 
 ## 12.1.2 Network configuration
+* **m** In order to define network config, you can press ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/plusbox.jpg).
+
+A popup **virt network wizzard** will guide you to enter network parameters ( press **n** if you want to directly create a new network entry without wizzard help ):
+![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/kvmnet.jpg).
