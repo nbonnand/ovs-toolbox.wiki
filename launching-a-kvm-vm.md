@@ -1,4 +1,4 @@
-## 12.1 Launching a new kvm vm
+## 12.1 Launching a new KVM vm
 
 ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/kvm01.jpg)
 * **a** Go to KVM tab
