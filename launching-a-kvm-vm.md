@@ -25,3 +25,7 @@ A popup **virt network wizzard** will guide you to enter network parameters ( pr
 ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/kvmnet.jpg).
 <br/>
 Here with have chosen 'openvswitch bridge' mode, because we want this new ASA interface to be connected to OvS. The OvS port will be created with name 'asav01-cons' on bridge 'br0'.
+Our ASAv will be provided with 3 interfaces:
+* **o** asav01-cons for console interface
+* **p** asav01-0 for gigabitethernet0 interface
+* **q** asav01-1 for gigabitethernet1 interface
