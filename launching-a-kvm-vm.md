@@ -36,4 +36,4 @@ Now we have few more options to configure.
 * **r** Push ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/plus.jpg) in order to create a new entry **s** and its value **t**. There is no wizzard editor , however please note that autocompletion will guide you for option name selection **s**.
 
 ## 12.1.4 Launching VM
-**u** When you are done with options configuration, press ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/validat.jpg) to create and launch VM.
+**u** When you are done with options configuration, press ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/validate.jpg) to create and launch VM.
