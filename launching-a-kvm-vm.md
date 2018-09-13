@@ -29,3 +29,8 @@ Our ASAv will be provided with 3 interfaces:
 * **o** asav01-cons for console interface
 * **p** asav01-0 for gigabitethernet0 interface
 * **q** asav01-1 for gigabitethernet1 interface
+* **l** Each of them will be on OvS bridge br0 
+
+## 12.1.3 Addition configuration
+Now we have few more options to configure. 
+* **r** Push ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/plus.jpg) in order to create a new entry **s** and its value **t**. There is no wizzard editor , however please note that autocompletion will guide you for option name selection **s**.
