@@ -86,4 +86,6 @@
 ### [11.7) Stopping, removing containers](https://github.com/nbonnand/ovs-toolbox/wiki/stopping-removing-containers)
 
 ## 12) KVM
+### [12.1) Launching a KVM VM](https://github.com/nbonnand/ovs-toolbox/wiki/launching-a-kvm-vm)
+
 ### ( Documentation in progress !!!!!!)
