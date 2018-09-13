@@ -1,6 +1,6 @@
 ## 11.7 Stopping, removing containers
 
-In order to stop one or multiple containers (`docker container stop CONTAINER`), 
+In order to stop one or multiple containers, 
  ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockerrm.jpg)
 * **a** Select containers
 * **b** To stop them, press ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/shut.jpg)
