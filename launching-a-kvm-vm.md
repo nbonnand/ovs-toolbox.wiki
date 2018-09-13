@@ -8,7 +8,7 @@
 * **e** Enter VM vcpu
 * **f** In order to define disk config, you can press ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/plusbox.jpg).
 
-A popup will guide you to enter disk parameters:
+A popup **virt network wizzard** will guide you to enter disk parameters:
 ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/kvmnet.jpg).
 <br/><br/>
 * **g**
