@@ -23,6 +23,7 @@ Associated with eth2, we have:
 * an ipv4 address 172.21.35.1/24
 * an ipv4 route 10.0.0.0/16 via 172.21.35.254
 * an ipv4 route 10.1.0.0/16 via 172.21.35.254
-
+<br/><br/>
 Let's have a look at a container created with this network template: 
 ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/dockernetmulti01.jpg)
+We see that all ip addresses and routes have been configured in the container !
