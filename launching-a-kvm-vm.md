@@ -47,7 +47,7 @@ sudo -n virt-install --name ASAV01 --ram 1024 --vcpu 1 --disk path=/home/vm/asav
 Let's now go to **Ports** tab and **IF** sub-tab,<br/>
 ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/kvmrun02.jpg)
 * **x** We can see that 3 ports asav01-0, asav01-1 and asav01-cons have been created on br0 bridge.
-* **y** If we select asav01-0 port, we can see in **external_ids** part some KVM information ( for example VM mac address of interface which is linked with asav01-0 port. )
+* **y** If we select asav01-0 port, we can see in **external_ids** part some KVM information ( for example VM mac address of ASAV interface which is linked with asav01-0 port. )
 
 <br/><br/>
 Let's Launch **virt-manager** [http://virt-manager.org/](http://virt-manager.org/) to follow launch status of this VM:
