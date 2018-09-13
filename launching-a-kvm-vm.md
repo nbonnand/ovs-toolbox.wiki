@@ -44,9 +44,10 @@ ovs-toolbox will launch following command in order to create ASAV01 VM:
 sudo -n virt-install --name ASAV01 --ram 1024 --vcpu 1 --disk path=/home/vm/asav01.qcow2,format=qcow2,device=disk,bus=ide,cache=none --disk path=/home/vm/asav_day0-iso,format=iso,device=cdrom --network bridge=br0,model=virtio,virtualport_type=openvswitch,target=asav01-cons --network bridge=br0,model=virtio,virtualport_type=openvswitch,target=asav01-0 --network bridge=br0,model=virtio,virtualport_type=openvswitch,target=asav01-1 --connect qemu:///system --cpu host --arch x86_64 --machine pc-1.0 --os-type linux --os-variant generic --noacpi --virt-type kvm --import --console pty,target_type=virtio --serial tcp,host=127.0.0.1:4554,mode=bind,protocol=telnet --noautoconsole
 ```
 <br/><br/>
+Let's now go to **Ports** tab and **IF** sub-tab,<br/>
 ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/kvmrun02.jpg)
-* **x** If we go to Port section, we can see that 3 ports have been created on br0 bridge.
-* **y** If we select ASAV01-CONS port we can see in **external_ids** part KVM information ( for example the VM mac adress of this interface. )
+* **x** We can see that 3 ports asav01-0, asav01-1 and asav01-cons have been created on br0 bridge.
+* **y** If we select asav01-0 port, we can see in **external_ids** part some KVM information ( for example VM mac address of interface which is linked with asav01-0 port. )
 
 <br/><br/>
 Let's Launch **virt-manager** [http://virt-manager.org/](http://virt-manager.org/) to follow launch status of this VM:
