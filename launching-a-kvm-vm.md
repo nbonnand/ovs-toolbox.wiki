@@ -1,5 +1,7 @@
 ## 12.1 Launching a new KVM vm
 
+This KVM section use a third party tool called virt-install which is part of virt-manager project [http://virt-manager.org/](http://virt-manager.org/). You have to install virt-manager and virt-install on your host first before going on further !
+
 ## 12.1.0 Main settings configuration
 ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/kvm01.jpg)
 * **a** Go to KVM tab
