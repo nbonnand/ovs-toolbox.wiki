@@ -24,4 +24,4 @@ A popup **virt disk wizzard** will guide you to enter disk parameters ( press **
 A popup **virt network wizzard** will guide you to enter network parameters ( press **n** if you want to directly create a new network entry without wizzard help ):
 ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/kvmnet.jpg).
 <br/>
-Here with have chosen 'Open vSwitch' mode, because we want this ASA interface to be connected to OvS. The OvS port will be created with name 'asav01-cons' on bridge 'br0'.
+Here with have chosen 'openvswitch bridge' mode, because we want this new ASA interface to be connected to OvS. The OvS port will be created with name 'asav01-cons' on bridge 'br0'.
