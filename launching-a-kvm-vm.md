@@ -1,5 +1,6 @@
 ## 12.1 Launching a new KVM vm
 
+## 12.1.0 Main settings configuration
 ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/kvm01.jpg)
 * **a** Go to KVM tab
 * **b** Go to virt-install tab
