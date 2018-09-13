@@ -52,3 +52,9 @@ Let's now go to **Ports** tab and **IF** sub-tab,<br/>
 <br/><br/>
 Let's Launch **virt-manager** [http://virt-manager.org/](http://virt-manager.org/) to follow launch status of this VM:
 ![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/kvmrun01.jpg)
+
+What does it look like in plotnetcfg ?
+![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/kvmrunplotnetcfg.jpg)
+* **z1** Go to plotnetcfg
+* **z2** Refresh image
+
