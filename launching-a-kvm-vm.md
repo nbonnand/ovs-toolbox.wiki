@@ -58,3 +58,5 @@ What does it look like in plotnetcfg ?
 * **z1** Go to plotnetcfg
 * **z2** Refresh image
 
+And finally what does it look like from ASAV01 console ?
+![kvm](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/kvmrun03.jpg)
