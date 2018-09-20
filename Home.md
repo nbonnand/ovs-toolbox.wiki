@@ -90,5 +90,5 @@
 
 ### ( Documentation in progress !!!!!!)
 
-## 13) VIDEO TUTORIALS
+## 13) Video Tutorials
 ### [ovs-toolbox tutorial 01: Open vSwitch vlans](https://www.youtube.com/watch?v=Vo2oNEatodM)
