@@ -1,1 +1,1 @@
-&copy; 2018 Nicolas Bonnand, Licensed under the Apache License, Version 2.0
+&copy; 2018 Nicolas Bonnand, licensed under the Apache License, Version 2.0
