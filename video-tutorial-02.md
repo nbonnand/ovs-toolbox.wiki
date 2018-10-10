@@ -6,3 +6,5 @@ In this tutorial, you'll learn how to:
 
 I am currently working on this video, it will be released soon.
 
+
+[Scripts used in video tutorial 02](https://github.com/nbonnand/ovs-toolbox/tree/master/misc/videotutorial2)
