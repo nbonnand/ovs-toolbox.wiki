@@ -8,4 +8,4 @@ I am currently working on this video, it will be released soon.
 
 The following scripts are used in this tutorial to create 2 AWS and 2 GCP instances:
 
-* [cloud_start.sh](https://github.com/nbonnand/ovs-toolbox/tree/master/misc/videotutorial2)
+* [cloud_start.sh](https://github.com/nbonnand/ovs-toolbox/blob/master/misc/videotutorial2/cloud_start.sh)
