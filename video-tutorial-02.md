@@ -10,5 +10,5 @@ I am currently working on this video, it will be released soon.
 
 The following scripts are used in this tutorial to create 2 AWS and 2 GCP instances:
 
-* [cloud_start.sh](https://github.com/nbonnand/ovs-toolbox/blob/master/misc/videotutorial2/cloud_start.sh)
-* [install_ovs_docker_plotnetcfg.sh](https://github.com/nbonnand/ovs-toolbox/blob/master/misc/videotutorial2/install_ovs_docker_plotnetcfg.sh)
+* [cloud_start.sh](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/misc/videotutorial2/cloud_start.sh)
+* [install_ovs_docker_plotnetcfg.sh](https://raw.githubusercontent.com/nbonnand/ovs-toolbox/master/misc/videotutorial2/install_ovs_docker_plotnetcfg.sh)
