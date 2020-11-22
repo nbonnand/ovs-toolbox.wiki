@@ -16,7 +16,23 @@ Press the add profile button **a** and fill the communication profile popup as i
 * **b** Select local if your custom script is local to your computer
 * **c** Enable custom script mode
 * **d** Enter path of your custom script
+
 Enter space separated arguments that you want to send to your custom script
 * **e** username will be root
 * **f** remote ip adress where you bridge is located will be 192.168.0.18
 * **g** ssh port will be 30022
+
+Example of myssh wrapper ( save it into /usr/local/bin/myssh ). Feel free to customize it to your needs.
+
+`#!/usr/bin/bash
+
+# custom communication profile script for ovs-tollbox
+
+username=$1
+hostname=$2
+port=$3
+
+shift 3
+
+ssh -i /home/nbonnand/.ssh/id_rsa -o StrictHostKeyChecking=no -o ConnectTimeout=10 -p $port $username@$hostname $@
+`
