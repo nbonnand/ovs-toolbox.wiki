@@ -24,7 +24,8 @@ Enter space separated arguments that you want to send to your custom script
 
 Example of myssh wrapper ( save it into /usr/local/bin/myssh ). Feel free to customize it to your needs.
 
-`#!/usr/bin/bash
+```shell
+#!/usr/bin/bash
 
 # custom communication profile script for ovs-tollbox
 
@@ -34,5 +35,7 @@ port=$3
 
 shift 3
 
+# Dont forget to replace /home/nbonnand/.ssh/id_rsa by your ssh private key path
+
 ssh -i /home/nbonnand/.ssh/id_rsa -o StrictHostKeyChecking=no -o ConnectTimeout=10 -p $port $username@$hostname $@
-`
+```
