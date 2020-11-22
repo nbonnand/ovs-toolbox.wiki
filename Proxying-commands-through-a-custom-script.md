@@ -31,11 +31,16 @@ shift 3
 ssh -i /home/nbonnand/.ssh/id_rsa -o StrictHostKeyChecking=no -o ConnectTimeout=10 -p $port $username@$hostname $@
 ```
 
-We are done with the wrapper script. Don't forget to give it execution rights.
+We are done with the wrapper script. Don't forget to give it execution rights and to test it with simple unix command
 
 ```console
-chmod 755 /usr/local/bin/myssh
+[nbonnand@anastelline ~]$ chmod 755 /usr/local/bin/myssh
+[nbonnand@anastelline ~]$ /usr/local/bin/myssh root 127.0.0.1 30022 uname -n
+anastelline.nexus7.tech
+[nbonnand@anastelline ~]$
 ```
+
+It works !
 
 Now let's create the communication profile in ovs-toolbox.
 
