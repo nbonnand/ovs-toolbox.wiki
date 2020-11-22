@@ -55,7 +55,7 @@ Enter space separated arguments that you want to send to your custom script
 * **e** username will be root
 * **f** remote ip adress where you bridge is located will be 192.168.0.18
 * **g** ssh port will be 30022
-* **h** the remote bridge name
+* **h** remote bridge name
 
 Save this communication profile by pressing OK.
 
