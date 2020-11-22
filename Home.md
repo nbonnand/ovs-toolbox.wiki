@@ -15,6 +15,7 @@
 ### [1.4) paramiko with login/password access profile example](https://github.com/nbonnand/ovs-toolbox/wiki/communication-profile-with-paramiko-and-password)
 ### [1.5) AWS EC2 Ubuntu access profile example](https://github.com/nbonnand/ovs-toolbox/wiki/AWS-EC2-ubuntu-access-profile-example)
 ### [1.6) AWS EC2 RedHat access profile example](https://github.com/nbonnand/ovs-toolbox/wiki/AWS-EC2-redhat-access-profile)
+### [1.7) Proxying commands through a custom script (https://github.com/nbonnand/ovs-toolbox/wiki/Proxying-commands-through-a-custom-script)
 ## 2) Open vSwitch basic admin
 ### [2.1.1) Creating a new bridge](https://github.com/nbonnand/ovs-toolbox/wiki/creating-a-new-bridge)
 ### [2.1.2) Selecting an existing bridge](https://github.com/nbonnand/ovs-toolbox/wiki/Select-an-existing-bridge)
