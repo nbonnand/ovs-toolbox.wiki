@@ -44,7 +44,7 @@ It works !
 
 Now let's create the communication profile in ovs-toolbox.
 
-Press the add profile button **a** and fill the communication profile popup as in ![communication profile popup](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/cust_comm_prof_01.jpg)
+Create a new communication profile and fill it as in ![communication profile popup](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/cust_comm_prof_01.jpg)
 
 * **a** Give a nickname to this communication profile
 * **b** Select local if your custom script is local to your computer
