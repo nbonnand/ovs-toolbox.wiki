@@ -16,7 +16,7 @@ This one is written in bash shell. Of course, you can write it in whatever langu
 ```shell
 #!/usr/bin/bash
 
-# custom communication profile script for ovs-tollbox
+# custom communication profile script example for ovs-tollbox
 
 username=$1
 hostname=$2
@@ -24,7 +24,9 @@ port=$3
 
 shift 3
 
+# ssh -i <SSH IDENTITY>  -o <SSH OPTION_1> ... -o <SSH OPTION_n> -p <PORT> <USERNAME>@<REMOTE_SERVER> <SHELL COMMAND>
 # Dont forget to replace /home/nbonnand/.ssh/id_rsa by your ssh private key path
+# $@ parameter is where ovs-toolbox will put commands for remote open-vswitch
 
 ssh -i /home/nbonnand/.ssh/id_rsa -o StrictHostKeyChecking=no -o ConnectTimeout=10 -p $port $username@$hostname $@
 ```
