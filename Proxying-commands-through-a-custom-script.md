@@ -16,7 +16,7 @@ This one is written in bash shell. Of course, you can write it in whatever langu
 ```shell
 #!/usr/bin/bash
 
-# custom communication profile script example for ovs-tollbox
+# custom communication profile script example for ovs-toolbox
 
 username=$1
 hostname=$2
