@@ -10,19 +10,8 @@ In this example:
 * ssh daemon is listening on non standard port 30022
 * We are using ssh key /home/bonnand/.ssh/id_rsa
 
-Press the add profile button **a** and fill the communication profile popup as in ![communication profile popup](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/cust_comm_prof_01.jpg)
-
-* **a** Give a nickname to this communication profile
-* **b** Select local if your custom script is local to your computer
-* **c** Enable custom script mode
-* **d** Enter path of your custom script
-
-Enter space separated arguments that you want to send to your custom script
-* **e** username will be root
-* **f** remote ip adress where you bridge is located will be 192.168.0.18
-* **g** ssh port will be 30022
-
-Example of myssh wrapper ( save it into /usr/local/bin/myssh ). Feel free to customize it to your needs.
+Time to write a wrapper script ! ( Save this one into **/usr/local/bin/myssh** ). Feel free to customize it to fit your needs.
+This one is written in bash shell. Of course, you can write it in whatever language ( python, perl, ruby, etc...)
 
 ```shell
 #!/usr/bin/bash
@@ -39,3 +28,25 @@ shift 3
 
 ssh -i /home/nbonnand/.ssh/id_rsa -o StrictHostKeyChecking=no -o ConnectTimeout=10 -p $port $username@$hostname $@
 ```
+
+We are done with the wrapper script. Don't forget to give it execution rights.
+
+```console
+chmod 755 /usr/local/bin/myssh
+```
+
+Now let's create the communication profile in ovs-toolbox.
+
+Press the add profile button **a** and fill the communication profile popup as in ![communication profile popup](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/cust_comm_prof_01.jpg)
+
+* **a** Give a nickname to this communication profile
+* **b** Select local if your custom script is local to your computer
+* **c** Enable custom script mode
+* **d** Enter path of your custom script
+
+Enter space separated arguments that you want to send to your custom script
+* **e** username will be root
+* **f** remote ip adress where you bridge is located will be 192.168.0.18
+* **g** ssh port will be 30022
+
+
