@@ -35,7 +35,7 @@ We are done with the wrapper script. Don't forget to give it execution rights an
 
 ```console
 [nbonnand@anastelline ~]$ chmod 755 /usr/local/bin/myssh
-[nbonnand@anastelline ~]$ /usr/local/bin/myssh root 127.0.0.1 30022 uname -n
+[nbonnand@anastelline ~]$ /usr/local/bin/myssh root 192.168.0.18 30022 uname -n
 anastelline.nexus7.tech
 [nbonnand@anastelline ~]$
 ```
