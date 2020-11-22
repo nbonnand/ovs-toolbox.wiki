@@ -10,4 +10,4 @@ In this example:
 * ssh daemon is listening on non standard port 30022
 * We are using ssh key /home/bonnand/.ssh/id_rsa
 
-Press the add profile button **a** and fill the communication profile popup as in ![communication profile popup](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/cust_comm_prof_01)
+Press the add profile button **a** and fill the communication profile popup as in ![communication profile popup](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/cust_comm_prof_01.jpg)
