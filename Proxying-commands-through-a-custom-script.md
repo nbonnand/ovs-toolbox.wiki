@@ -49,4 +49,8 @@ Enter space separated arguments that you want to send to your custom script
 * **f** remote ip adress where you bridge is located will be 192.168.0.18
 * **g** ssh port will be 30022
 
+Save this communication profile by pressing OK.
+
+Note:
+* In this example, we have used a script with 3 parameters. There are no limitations on parameters number, as long as your script matches the number of arguments that you are declaring in args fields.
 
