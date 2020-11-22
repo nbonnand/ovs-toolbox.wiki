@@ -1,4 +1,4 @@
-## 1.7 Proxying commands through a custom script
+## 1.7 Proxifying commands through a custom script
 
 Let's suppose that we are using a non standard way to reach remote bridge.
 We can develop our own wrapper script that will be used as a proxy for all commands sent to remote bridge.
