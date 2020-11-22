@@ -1,0 +1,13 @@
+## 1.7 Proxying commands through a custom script
+
+Let's suppose that we are using a non standard way to reach remote bridge.
+We can develop our own wrapper script that will be used as a proxy for all commands sent to remote bridge.
+
+In this example:
+* OvS bridge is br0
+* It is located on host 192.168.0.18.
+* We are using root username to access 192.168.0.17
+* ssh daemon is listening on non standard port 30022
+* We are using ssh key /home/bonnand/.ssh/id_rsa
+
+Press the add profile button **a** and fill the communication profile popup as in ![communication profile popup](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/cust_comm_prof_01)
