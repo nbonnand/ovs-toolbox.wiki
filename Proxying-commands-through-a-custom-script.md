@@ -6,7 +6,7 @@ We can develop our own wrapper script that will be used as a proxy for all comma
 In this example:
 * OvS bridge is br0
 * It is located on host 192.168.0.18.
-* We are using root username to access 192.168.0.17
+* We are using root username to access 192.168.0.18
 * ssh daemon is listening on non standard port 30022
 * We are using ssh key /home/bonnand/.ssh/id_rsa
 
