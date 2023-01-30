@@ -1,4 +1,4 @@
-## 14.1 Displaying console
+## 14.1 Console/transaction logs
 
 All actions done with ovs-toolbox are logged in a transaction log. This log can be displayed.
  ![diag](https://github.com/nbonnand/ovs-toolbox/blob/master/src/wiki/ovs-toolbox_console.png)
